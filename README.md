@@ -126,6 +126,29 @@ Each run produces a markdown file with:
 
 ---
 
+## Risk metrics computed
+
+For each fund, the tool computes a full behavioural suite from daily NAV data:
+
+| Metric | What it measures |
+|---|---|
+| **CAGR** | Annualised return since inception (or over the common window) |
+| **Max Drawdown** | Worst peak-to-trough percentage fall in NAV history |
+| **Recovery Days** | Days from the trough to regain the prior peak — what matters for SIP investors |
+| **Sortino Ratio** | `(CAGR − 6%) / downside deviation` — penalises only downside volatility, not upside. More honest than Sharpe for equity funds. |
+| **Sharpe Ratio** | `(CAGR − 6%) / total volatility` — included for factsheet cross-checking only |
+| **Downside Deviation** | Annualised std dev of negative daily returns. Denominator is total days, not just bad days — prevents funds with rare bad days from looking artificially safe. |
+| **Rolling 12m windows** | Every overlapping 12-month return in the NAV history. Shows the *distribution* of outcomes, not one lucky start date. |
+| **Rolling win rate** | % of 12-month windows with a positive return |
+| **Beta** | CAPM linear regression of daily fund returns vs benchmark. A beta of 1.2 means the fund amplifies index moves by 20%. |
+| **Naive Alpha** | Fund CAGR − Benchmark CAGR over the shared window (in percentage points per year) |
+| **Jensen's Alpha** | `Fund CAGR − (6% + beta × (Benchmark CAGR − 6%))` — the return left over *after accounting for leverage*. A fund with beta 1.3 needs to return 30% more than the risk premium just to break even on Jensen's. Much harder bar than naive alpha. |
+| **Beat %** | Share of overlapping 12-month windows the fund finished ahead of the benchmark. A single point-to-point alpha is one draw dominated by its start date. Beat % shows whether the edge *repeated*. |
+
+**Risk-free rate**: fixed at 6% (approximate Indian government rate) across all metrics for consistency.
+
+---
+
 ## Benchmark comparison
 
 Funds are compared against a **real index fund**, not the index itself.
