@@ -225,7 +225,7 @@ def _alpha_cell(s: Scored) -> str:
     if bm is None or not bm.usable:
         return "n/a"
     sign = "+" if bm.alpha_pct >= 0 else ""
-    return f"**{sign}{bm.alpha_pct:.1f}**" if bm.alpha_pct >= 0 else f"{sign}{bm.alpha_pct:.1f}"
+    return f"**{sign}{bm.alpha_pct:.1f}**" if bm.alpha_pct >= 0 else f"**{sign}{bm.alpha_pct:.1f}**"
 
 
 def _beta_cell(s: Scored) -> str:

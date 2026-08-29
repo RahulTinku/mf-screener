@@ -54,10 +54,11 @@ Hard filters (not scored, just excluded): AUM < Rs 500 Cr, AUM > Rs 60,000 Cr, E
 ```bash
 git clone https://github.com/yourusername/mf-screener.git
 cd mf-screener
-pip3 install -r requirements.txt   # or: pip install requests
 ```
 
-No additional setup. Data is fetched live from public APIs (Kuvera, MFAPI, AMFI) and cached locally.
+No dependencies to install — the tool uses only Python's standard library (`urllib`, `ssl`, `json`, `argparse`). Python 3.9+ required.
+
+Data is fetched live from public APIs (Kuvera, MFAPI, AMFI) on first run and cached in `./data/` for 12–24 hours.
 
 ---
 
@@ -191,6 +192,17 @@ Responses are cached locally (scheme list: 24h, NAV series: 12h) to avoid rate-l
 ## Disclaimer
 
 This tool is a screening aid for research purposes. It does not constitute investment advice. The author is not a SEBI-registered Research Analyst or Investment Adviser. All investment decisions are your own.
+
+---
+
+## Running tests
+
+```bash
+pip install pytest
+pytest tests/ -v
+```
+
+The test suite covers scoring logic, risk metrics, benchmark comparison, CAPM calculations, and period-bias handling. No network calls are made during tests — all data is synthetic.
 
 ---
 

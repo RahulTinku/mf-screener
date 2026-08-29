@@ -1,4 +1,4 @@
-"""Forward-looking scoring for small cap funds.
+"""Forward-looking scoring for equity mutual funds.
 
 The deliberate choice here is to weight *structural* and *behavioural* factors
 far above trailing returns.
@@ -33,6 +33,7 @@ persistence is close to zero across periods; ranking on it is ranking on noise.
 """
 from __future__ import annotations
 
+import datetime as _dt
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional
 
@@ -364,8 +365,6 @@ def _flag_history_gap(
         launch_year = int(fundamentals.start_date[:4])
     except (ValueError, TypeError):
         return
-
-    import datetime as _dt
 
     stated_years = _dt.date.today().year - launch_year
     if stated_years - risk.years_of_history > 2.0:
