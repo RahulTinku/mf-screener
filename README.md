@@ -12,17 +12,15 @@ This tool scores on things that actually persist: fund size, cost, manager convi
 
 **Requirements:** Python 3.9+, internet access (fetches live data on first run).
 
+> **Don't have Python?** Download it from [python.org](https://python.org/downloads) — any 3.9+ version works. Check with `python --version` or `python3 --version`.
+
 ```bash
 git clone https://github.com/RahulTinku/mf-screener.git
 cd mf-screener
-
-# Option A: uv (recommended)
-uv sync
-uv run python run.py --category "Small Cap Fund"
-
-# Option B: plain Python
 python run.py --category "Small Cap Fund"
 ```
+
+No packages to install — uses Python's standard library only.
 
 Output: a ranked markdown report at `reports/small-cap-fund-YYYY-MM-DD.md`, plus a short summary in the terminal.
 
@@ -123,12 +121,8 @@ Data is fetched live from public APIs (Kuvera, MFAPI, AMFI) on first run and cac
 ## Run
 
 ```bash
-# Wrapper script (no install needed)
+# Basic
 python run.py --category "Small Cap Fund"
-
-# After install (uv sync or pip install -e .)
-uv run mfscreener --category "Small Cap Fund"
-# or: mfscreener --category "Small Cap Fund"
 
 # With filters
 python run.py --category "Mid Cap Fund" --min-years 6 --min-aum 500 --max-aum 50000
@@ -269,12 +263,6 @@ This tool is a screening aid for research purposes. It does not constitute inves
 ## Running tests
 
 ```bash
-# uv
-uv sync --group dev
-uv run pytest tests/ -v
-
-# pip
-pip install -e .
 pip install pytest
 pytest tests/ -v
 ```
