@@ -41,3 +41,7 @@ reports/household-*
 # Internal planning docs — not for public repo
 MONETIZATION.md
 REEL_SCRIPT.md
+
+# uv lockfile — not needed for a no-dependency project
+uv.lock
+.github/instructions/wmt-copilot.instructions.md
