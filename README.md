@@ -2,7 +2,7 @@
 
 A CLI tool that ranks Indian equity mutual funds on **structural factors** — not trailing returns.
 
-Most screeners sort by "best 3-year CAGR." That's return chasing with extra steps. Equity fund return persistence is [close to zero](https://www.sebi.gov.in) across periods — the top fund this year is nearly random next year.
+Most screeners sort by "best 3-year CAGR." That's return chasing with extra steps. Equity fund return persistence is close to zero across periods — the top fund this year is nearly random next year.
 
 This tool scores on things that actually persist: fund size, cost, manager conviction, downside behaviour, and consistency. Trailing return gets **5% weight. On purpose.**
 
@@ -99,7 +99,7 @@ Weights are tilted away from trailing returns (which don't persist) toward struc
 | **Consistency** | 10% | Distribution of rolling 12-month windows, not one lucky start date |
 | **Trailing return** | 5% | Capped low — near-zero persistence across periods |
 
-Hard filters (not scored, just excluded): AUM < Rs 500 Cr, AUM > Rs 60,000 Cr, ER > 1.20%, NAV history < 6 years.
+Hard filters (not scored, just excluded): AUM < Rs 500 Cr, AUM > Rs 60,000 Cr, ER > 1.20%. Min NAV history is set by `--min-years` (no default — recommended: 6).
 
 **Alpha is reported, not scored.** It's a realised trailing return — folding it into the weights would make this a performance chase wearing different clothes.
 
