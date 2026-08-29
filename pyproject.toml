@@ -14,6 +14,9 @@ dependencies = []
 [project.scripts]
 mfscreener = "mfscreener.cli:main"
 
+[dependency-groups]
+dev = ["pytest>=7.0"]
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["mfscreener*"]

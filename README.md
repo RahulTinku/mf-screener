@@ -8,7 +8,65 @@ This tool scores on things that actually persist: fund size, cost, manager convi
 
 ---
 
+## Quick start
+
+**Requirements:** Python 3.9+, internet access (fetches live data on first run).
+
+```bash
+git clone https://github.com/RahulTinku/mf-screener.git
+cd mf-screener
+
+# Option A: uv (recommended)
+uv sync
+uv run python run.py --category "Small Cap Fund"
+
+# Option B: plain Python
+python run.py --category "Small Cap Fund"
+```
+
+Output: a ranked markdown report at `reports/small-cap-fund-YYYY-MM-DD.md`, plus a short summary in the terminal.
+
+The first run downloads scheme data and may take 1–3 minutes depending on category size.
+
+---
+
+## How fund selection works
+
+This tool does **not** take individual fund names as input. You pick a SEBI category, and it automatically screens every **Direct, Growth** scheme in that category.
+
+| You provide | The tool fetches |
+|---|---|
+| `--category "Small Cap Fund"` | All direct-growth small cap schemes from Kuvera |
+| Filters (`--min-aum`, `--min-years`, etc.) | Which of those qualify or get excluded |
+
+**Where fund names appear:**
+- **Terminal** — top N ranked funds printed after the run
+- **Report** — full ranked table, detailed evidence for top N, and excluded funds with reasons
+
+There is no `--fund` flag or search-by-name option. To check one specific fund, run its category and find it in the report.
+
+**Supported categories** (must match exactly):
+
+| Category | Notes |
+|---|---|
+| Small Cap Fund | |
+| Mid Cap Fund | |
+| Flexi Cap Fund | |
+| Large Cap Fund | |
+| Large & Mid Cap fund | Lowercase "fund" — matches Kuvera's label |
+| Multi Cap Fund | |
+| Value Fund | |
+| Focused Fund | |
+| Contra Fund | |
+| ELSS | |
+
+`--category` defaults to `"Small Cap Fund"` if omitted.
+
+---
+
 ## What it produces
+
+Fund names are in the report — you don't pass them in.
 
 ```
 # Small Cap Fund screen — 21 Aug 2026
@@ -49,14 +107,14 @@ Hard filters (not scored, just excluded): AUM < Rs 500 Cr, AUM > Rs 60,000 Cr, E
 
 ## Install
 
-**Requirements**: Python 3.9+, internet access
-
 ```bash
-git clone https://github.com/yourusername/mf-screener.git
+git clone https://github.com/RahulTinku/mf-screener.git
 cd mf-screener
 ```
 
-No dependencies to install — the tool uses only Python's standard library (`urllib`, `ssl`, `json`, `argparse`). Python 3.9+ required.
+**Runtime:** no third-party packages — stdlib only (`urllib`, `ssl`, `json`, `argparse`).
+
+**Development / tests:** pytest is in the `dev` dependency group (see [Running tests](#running-tests)).
 
 Data is fetched live from public APIs (Kuvera, MFAPI, AMFI) on first run and cached in `./data/` for 12–24 hours.
 
@@ -65,8 +123,12 @@ Data is fetched live from public APIs (Kuvera, MFAPI, AMFI) on first run and cac
 ## Run
 
 ```bash
-# Basic: screen all small cap funds
+# Wrapper script (no install needed)
 python run.py --category "Small Cap Fund"
+
+# After install (uv sync or pip install -e .)
+uv run mfscreener --category "Small Cap Fund"
+# or: mfscreener --category "Small Cap Fund"
 
 # With filters
 python run.py --category "Mid Cap Fund" --min-years 6 --min-aum 500 --max-aum 50000
@@ -88,11 +150,7 @@ Report saves to `reports/{category}-{date}.md` automatically.
 ## All options
 
 ```
---category          Fund category to screen (required)
-                    Choices: Small Cap Fund, Mid Cap Fund, Flexi Cap Fund,
-                    Large Cap Fund, Large & Mid Cap fund, Multi Cap Fund,
-                    Value Fund, Focused Fund, Contra Fund, ELSS
-
+--category          Fund category to screen (see supported categories above)
 --min-years N       Minimum NAV history in years (recommended: 6)
 --min-aum Cr        AUM floor in Rs crore
 --max-aum Cr        AUM ceiling in Rs crore
@@ -185,7 +243,20 @@ All public, unauthenticated:
 - **MFAPI** — full daily NAV history (used for drawdown, recovery, rolling windows, Sortino)
 - **AMFI** — daily NAV file for benchmark index fund lookup
 
+Fund names in reports are scheme names (e.g. "Tata Small Cap"), not AMC names. The scheme master list comes from Kuvera.
+
 Responses are cached locally (scheme list: 24h, NAV series: 12h) to avoid rate-limiting on repeat runs.
+
+---
+
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `category 'X' not in Kuvera master` | Category string must match exactly (see table above) |
+| `data fetch failed` | Check network access to api.kuvera.in, api.mfapi.in, www.amfiindia.com |
+| No funds qualified | Loosen filters: `--min-years 4`, raise `--max-aum`, etc. |
+| Want one fund only | Run its category; search the report for the name |
 
 ---
 
@@ -198,6 +269,12 @@ This tool is a screening aid for research purposes. It does not constitute inves
 ## Running tests
 
 ```bash
+# uv
+uv sync --group dev
+uv run pytest tests/ -v
+
+# pip
+pip install -e .
 pip install pytest
 pytest tests/ -v
 ```
@@ -213,6 +290,7 @@ PRs welcome. Areas that would improve the tool:
 - Score history tracking (week-over-week trend)
 - Additional categories (International, Hybrid)
 - Better handling of funds with missing turnover data
+- `--list-schemes` to print fund names in a category without a full screen
 
 ---
 
