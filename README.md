@@ -1,0 +1,186 @@
+# mf-screener
+
+A CLI tool that ranks Indian equity mutual funds on **structural factors** — not trailing returns.
+
+Most screeners sort by "best 3-year CAGR." That's return chasing with extra steps. Equity fund return persistence is [close to zero](https://www.sebi.gov.in) across periods — the top fund this year is nearly random next year.
+
+This tool scores on things that actually persist: fund size, cost, manager conviction, downside behaviour, and consistency. Trailing return gets **5% weight. On purpose.**
+
+---
+
+## What it produces
+
+```
+# Small Cap Fund screen — 21 Aug 2026
+Schemes evaluated: 35 | Qualified: 18 | Direct, Growth only
+
+# | Fund                    | AUM Cr | ER %  | Turnover | Score | Alpha pp | Beat %
+1 | Bank Of India Small Cap |  2,819 | 0.45  |   0.81   |  85   |  +5.7    |  74
+2 | Edelweiss Small Cap     |  6,825 | 0.65  |   0.21   |  79   |  +3.5    |  72
+3 | Invesco India Small Cap | 14,475 | 0.41  |   0.33   |  79   |  +5.7    |  79
+4 | Tata Small Cap          | 12,696 | 0.50  |   0.09   |  76   |  +1.9    |  61
+5 | Canara Robeco Small Cap | 14,231 | 0.44  |   0.30   |  76   |  +1.8    |  64
+```
+
+Full report: detailed evidence per fund, benchmark comparison, excluded funds with reasons, limitations.
+
+See [`reports/`](reports/) for real outputs.
+
+---
+
+## How it scores
+
+Weights are tilted away from trailing returns (which don't persist) toward structural facts:
+
+| Factor | Weight | Why it's forward-looking |
+|---|---|---|
+| **Capacity (AUM)** | 30% | A Rs 40,000 Cr "small cap" fund is a mid cap fund in practice |
+| **Cost (ER)** | 20% | The only number known with certainty in advance. Compounds every year. |
+| **Churn (turnover)** | 15% | Low turnover = conviction. High turnover = momentum-renting + hidden impact cost |
+| **Downside behaviour** | 20% | Max drawdown + recovery speed + Sortino ratio |
+| **Consistency** | 10% | Distribution of rolling 12-month windows, not one lucky start date |
+| **Trailing return** | 5% | Capped low — near-zero persistence across periods |
+
+Hard filters (not scored, just excluded): AUM < Rs 500 Cr, AUM > Rs 60,000 Cr, ER > 1.20%, NAV history < 6 years.
+
+**Alpha is reported, not scored.** It's a realised trailing return — folding it into the weights would make this a performance chase wearing different clothes.
+
+---
+
+## Install
+
+**Requirements**: Python 3.9+, internet access
+
+```bash
+git clone https://github.com/yourusername/mf-screener.git
+cd mf-screener
+pip3 install -r requirements.txt   # or: pip install requests
+```
+
+No additional setup. Data is fetched live from public APIs (Kuvera, MFAPI, AMFI) and cached locally.
+
+---
+
+## Run
+
+```bash
+# Basic: screen all small cap funds
+python run.py --category "Small Cap Fund"
+
+# With filters
+python run.py --category "Mid Cap Fund" --min-years 6 --min-aum 500 --max-aum 50000
+
+# Remove period bias — all funds measured over the same window
+python run.py --category "Small Cap Fund" --min-years 6 --common-window
+
+# Skip benchmark comparison
+python run.py --category "ELSS" --no-benchmark
+
+# Show top 5 in detail (default: 10)
+python run.py --category "Flexi Cap Fund" --top 5
+```
+
+Report saves to `reports/{category}-{date}.md` automatically.
+
+---
+
+## All options
+
+```
+--category          Fund category to screen (required)
+                    Choices: Small Cap Fund, Mid Cap Fund, Flexi Cap Fund,
+                    Large Cap Fund, Large & Mid Cap fund, Multi Cap Fund,
+                    Value Fund, Focused Fund, Contra Fund, ELSS
+
+--min-years N       Minimum NAV history in years (recommended: 6)
+--min-aum Cr        AUM floor in Rs crore
+--max-aum Cr        AUM ceiling in Rs crore
+--max-expense %     Expense ratio ceiling (default hard limit: 1.20%)
+--top N             Funds to show in detail (default: 10)
+
+--common-window     Measure all funds over the same shared time window.
+                    Removes the bias that punishes older funds for surviving
+                    crashes younger funds were never exposed to.
+
+--benchmark-code    AMFI scheme code to use as benchmark (overrides default)
+--no-benchmark      Skip benchmark comparison entirely
+
+--out PATH          Custom output file path
+--cache-dir PATH    Cache directory (default: ./data)
+--verbose           Debug logging
+```
+
+---
+
+## What to expect in the report
+
+Each run produces a markdown file with:
+
+1. **Run parameters** — what filters were applied, which benchmark was used
+2. **Scoring methodology** — weights and rationale
+3. **Ranked table** — all qualified funds sorted by score, with sub-scores and alpha
+4. **Active vs passive summary** — how many funds beat the index fund, over what window
+5. **Evidence per fund** (top N) — AUM, expense ratio, turnover, max drawdown, recovery days, rolling 12m distribution, Sortino, Sharpe, beta, Jensen's alpha, beat rate
+6. **Excluded funds** — every fund that failed a filter, and why
+7. **Limitations** — what the tool cannot see (holdings, manager tenure changes, mandate drift, survivorship bias)
+
+---
+
+## Benchmark comparison
+
+Funds are compared against a **real index fund**, not the index itself.
+
+An index TRI has no expense ratio, no tracking error, and no cash drag — it's not a return any investor could have captured. The passive product on the shelf is the honest hurdle.
+
+Defaults:
+- Small Cap → Nippon India Nifty Smallcap 250 Index Fund
+- Mid Cap → Nifty Midcap 150 Index Fund
+- Large Cap → Nifty 50 Index Fund
+- Diversified (Flexi/Multi/Value/Focused/Contra/ELSS) → Nifty 500 Index Fund
+
+When multiple index funds track the same index, the one with the deepest NAV history is used (longest overlap = most reliable alpha estimate).
+
+---
+
+## What this tool cannot tell you
+
+- **Current holdings** — Kuvera/MFAPI don't publish portfolio-level data
+- **Manager tenure** — whether the manager who built the track record is still there
+- **Mandate drift** — a "small cap fund" quietly holding large caps
+- **Survivorship bias** — funds that closed or merged are not in the dataset
+- **Future returns** — no tool can
+
+This is a hypothesis generator, not a buy list.
+
+---
+
+## Data sources
+
+All public, unauthenticated:
+- **Kuvera API** — scheme master, AUM, expense ratio, turnover, trailing returns
+- **MFAPI** — full daily NAV history (used for drawdown, recovery, rolling windows, Sortino)
+- **AMFI** — daily NAV file for benchmark index fund lookup
+
+Responses are cached locally (scheme list: 24h, NAV series: 12h) to avoid rate-limiting on repeat runs.
+
+---
+
+## Disclaimer
+
+This tool is a screening aid for research purposes. It does not constitute investment advice. The author is not a SEBI-registered Research Analyst or Investment Adviser. All investment decisions are your own.
+
+---
+
+## Contributing
+
+PRs welcome. Areas that would improve the tool:
+- Portfolio overlap detection across funds you already hold
+- Score history tracking (week-over-week trend)
+- Additional categories (International, Hybrid)
+- Better handling of funds with missing turnover data
+
+---
+
+## License
+
+MIT

@@ -34,3 +34,7 @@ htmlcov/
 reports/*.html
 reports/rahul-*
 reports/household-*
+
+# Internal planning docs — not for public repo
+MONETIZATION.md
+REEL_SCRIPT.md
