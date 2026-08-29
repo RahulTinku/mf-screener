@@ -1,5 +1,5 @@
-# mf-screener has no third-party runtime dependencies.
-# The standard library (urllib, ssl, json, argparse, dataclasses) covers everything.
-#
-# For development and testing:
-# pip install pytest
+# No runtime dependencies — uses Python standard library only.
+# Python 3.9+ required.
+
+# Development / testing
+pytest>=7.0
