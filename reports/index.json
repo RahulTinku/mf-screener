@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "category": "Small Cap Fund",
+      "generated_on": "2026-08-29",
+      "file": "small-cap-fund-2026-08-29.json"
+    },
+    {
+      "category": "Mid Cap Fund",
+      "generated_on": "2026-08-29",
+      "file": "mid-cap-fund-common-window-2026-08-29.json"
+    },
+    {
+      "category": "Focused Fund",
+      "generated_on": "2026-08-29",
+      "file": "focused-fund-2026-08-29.json"
+    },
+    {
+      "category": "Flexi Cap Fund",
+      "generated_on": "2026-08-29",
+      "file": "flexi-cap-fund-2026-08-29.json"
+    }
+  ]
+}

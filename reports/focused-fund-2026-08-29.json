@@ -1,0 +1,1093 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-08-29",
+  "category": "Focused Fund",
+  "summary": {
+    "evaluated": 28,
+    "qualified": 21,
+    "shown": 10,
+    "benchmark": {
+      "label": "Nifty 500",
+      "scheme_name": "Axis Nifty 500 Index Fund",
+      "scheme_code": "152731",
+      "start": "2024-07-16",
+      "end": "2026-08-18",
+      "years": 2.088980150581793,
+      "fund_cagr_pct": 5.154925382422015,
+      "bench_cagr_pct": 1.3702821999814097,
+      "alpha_pct": 3.7846431824406057,
+      "beat_rate_pct": 66.66666666666666,
+      "windows_compared": 54,
+      "worst_excess_12m_pct": -2.2014705270393398,
+      "best_excess_12m_pct": 9.892623487720586,
+      "beta": 0.9286188407857544,
+      "jensen_alpha_pct": 3.4541685590404523
+    },
+    "short_benchmark_window": true
+  },
+  "methodology": {
+    "weights": {
+      "capacity": 0.3,
+      "cost": 0.2,
+      "churn": 0.15,
+      "downside": 0.2,
+      "consistency": 0.1,
+      "trailing_return": 0.05
+    },
+    "thresholds": {
+      "min_years_history": 3.0,
+      "min_aum_cr": 500.0,
+      "max_aum_cr": 60000.0,
+      "max_expense_ratio": 1.2
+    },
+    "ranking_note": "The structural score does not include alpha. For fund selection, read Jensen's Alpha first, Sharpe second, then rolling benchmark beat rate."
+  },
+  "funds": [
+    {
+      "rank": 1,
+      "code": "CAFEDG-GR",
+      "name": "Canara Robeco Focused",
+      "score": 85.59,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2871.7,
+        "expense_ratio": 0.48,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.38,
+        "fund_manager": "Shridatta Bhandwaldar; Amit Kadam",
+        "start_date": "2021-05-17"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.489607390300232,
+        "recovery_days": 328,
+        "still_underwater": false,
+        "downside_deviation_pct": 9.504623274004095,
+        "sortino": 0.8883756254838715,
+        "std_dev_pct": 13.380178277540121,
+        "sharpe": 0.6310585308273096,
+        "worst_12m_pct": -3.1466913465987956,
+        "best_12m_pct": 45.57731262660363,
+        "rolling_12m_positive_rate": 88.23529411764706,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 14.44367564603195
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 80.0,
+        "churn": 87.56756756756756,
+        "downside": 78.4141035619861,
+        "consistency": 90.33613445378151,
+        "trailing_return": 34.6692
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 5.154925382422015,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 3.7846431824406057,
+        "beat_rate_pct": 66.66666666666666,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -2.2014705270393398,
+        "best_excess_12m_pct": 9.892623487720586,
+        "beta": 0.9286188407857544,
+        "jensen_alpha_pct": 3.4541685590404523
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 2,
+      "code": "KO485D-GR",
+      "name": "Kotak Focused",
+      "score": 83.91,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 4457.0,
+        "expense_ratio": 0.6,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.26899999999999996,
+        "fund_manager": "Shibani Kurian",
+        "start_date": "2019-07-10"
+      },
+      "risk": {
+        "max_drawdown_pct": -17.938000696621394,
+        "recovery_days": 357,
+        "still_underwater": false,
+        "downside_deviation_pct": 9.890901444602267,
+        "sortino": 1.039840387458317,
+        "std_dev_pct": 13.973147185598886,
+        "sharpe": 0.736051703589526,
+        "worst_12m_pct": -0.884368008948544,
+        "best_12m_pct": 43.3984962406015,
+        "rolling_12m_positive_rate": 99.01960784313727,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 16.28495879046725
+      },
+      "components": {
+        "capacity": 95.83714285714285,
+        "cost": 66.66666666666666,
+        "churn": 93.56756756756756,
+        "downside": 79.8012613595994,
+        "consistency": 100.0,
+        "trailing_return": 36.608
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 7.049498747821725,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 5.679216547840316,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": 1.1025723265163156,
+        "best_excess_12m_pct": 10.69078204838845,
+        "beta": 0.9759002621022818,
+        "jensen_alpha_pct": 5.567641562319467
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2019 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 3,
+      "code": "RGIFD1-GR",
+      "name": "Invesco India Focused",
+      "score": 82.82,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 6065.1,
+        "expense_ratio": 0.49,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.29,
+        "fund_manager": "Taher Badshah; Hiten Jain",
+        "start_date": "2020-09-29"
+      },
+      "risk": {
+        "max_drawdown_pct": -21.730890713834484,
+        "recovery_days": 590,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.933850062562515,
+        "sortino": 1.5975465577302976,
+        "std_dev_pct": 15.789744001140551,
+        "sharpe": 1.1062455812408494,
+        "worst_12m_pct": -8.248407643312106,
+        "best_12m_pct": 73.84701912260967,
+        "rolling_12m_positive_rate": 76.47058823529412,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 23.467334530185944
+      },
+      "components": {
+        "capacity": 91.24257142857142,
+        "cost": 78.88888888888889,
+        "churn": 92.43243243243244,
+        "downside": 79.95910929550496,
+        "consistency": 73.52941176470588,
+        "trailing_return": 49.229200000000006
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 6.481749667142966,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 5.111467467161557,
+        "beat_rate_pct": 37.03703703703704,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -13.468862519545743,
+        "best_excess_12m_pct": 10.063544027064875,
+        "beta": 1.0634970904393999,
+        "jensen_alpha_pct": 5.405441077018237
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2020 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "beat Nifty 500 on CAGR (+5.1 pp/yr) but won only 37% of rolling 12m windows - the edge is concentrated in a few periods, not repeated"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 4,
+      "code": "D205-GR",
+      "name": "Bandhan Focused",
+      "score": 82.16,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2086.1,
+        "expense_ratio": 0.67,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.41,
+        "fund_manager": "Manish Gunwani; Kirthi Jain; Ritika Behera; Gaurav Satra; Rahul Agarwal",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -17.80742729807092,
+        "recovery_days": 322,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.344474780553929,
+        "sortino": 0.9392173187431774,
+        "std_dev_pct": 14.913618242798599,
+        "sharpe": 0.6514656409345697,
+        "worst_12m_pct": -3.186919124322607,
+        "best_12m_pct": 48.61115076079818,
+        "rolling_12m_positive_rate": 94.1747572815534,
+        "rolling_windows": 103,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 15.71570986719828
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 58.88888888888888,
+        "churn": 85.94594594594595,
+        "downside": 79.49675923395492,
+        "consistency": 98.82108183079058,
+        "trailing_return": 34.224
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 5.7892413411374966,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 4.418959141156087,
+        "beat_rate_pct": 63.63636363636363,
+        "windows_compared": 55,
+        "worst_excess_12m_pct": -8.106468311199011,
+        "best_excess_12m_pct": 12.221252626773783,
+        "beta": 1.0258312068159983,
+        "jensen_alpha_pct": 4.538550339148076
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 5,
+      "code": "EDFCD1-GR",
+      "name": "Edelweiss Focused",
+      "score": 77.29,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 1044.0,
+        "expense_ratio": 0.85,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.29,
+        "fund_manager": "Sumanta Khan; Amit Vora; Trideep Bhattacharya; Mehul Dalmia",
+        "start_date": "2022-08-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -17.14617041250208,
+        "recovery_days": 463,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.309668618917101,
+        "sortino": 0.8261050617292894,
+        "std_dev_pct": 14.596397883283812,
+        "sharpe": 0.5834911804228616,
+        "worst_12m_pct": -5.748522833949976,
+        "best_12m_pct": 48.142997382198956,
+        "rolling_12m_positive_rate": 89.2156862745098,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 14.51686943083903
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 38.88888888888887,
+        "churn": 92.43243243243244,
+        "downside": 72.08214318568423,
+        "consistency": 91.73669467787116,
+        "trailing_return": 41.1504
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 3.1802323579750436,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 1.809950157993634,
+        "beat_rate_pct": 66.66666666666666,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -3.111441949646676,
+        "best_excess_12m_pct": 3.1203920118971107,
+        "beta": 1.01913630078132,
+        "jensen_alpha_pct": 1.8985458303474205
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 6,
+      "code": "MHMFEDG-GR",
+      "name": "Mahindra Manulife Focused",
+      "score": 76.23,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2161.3,
+        "expense_ratio": 0.78,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.59,
+        "fund_manager": "Krishna Sanghavi; Fatema Pacha",
+        "start_date": "2020-11-17"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.46565217249233,
+        "recovery_days": 502,
+        "still_underwater": false,
+        "downside_deviation_pct": 9.74432504437984,
+        "sortino": 0.935846095890319,
+        "std_dev_pct": 13.644385883745672,
+        "sharpe": 0.6683473061790688,
+        "worst_12m_pct": -5.667072943590689,
+        "best_12m_pct": 56.58446831688843,
+        "rolling_12m_positive_rate": 87.25490196078431,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 15.119188549869133
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 46.66666666666666,
+        "churn": 76.21621621621622,
+        "downside": 72.38174865699551,
+        "consistency": 88.93557422969187,
+        "trailing_return": 41.9372
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 0.8649660128264847,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": -0.505316187154925,
+        "beat_rate_pct": 68.51851851851852,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -2.530767594620986,
+        "best_excess_12m_pct": 3.897489953683031,
+        "beta": 0.8842752316472964,
+        "jensen_alpha_pct": -1.0410892071004652
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2020 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "TRAILS Nifty 500 by 0.5 pp/yr over the 2.1y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 7,
+      "code": "BS292GZ-GR",
+      "name": "ABSL Focused",
+      "score": 75.81,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 8016.6,
+        "expense_ratio": 0.77,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.28,
+        "fund_manager": "Kunal Sangoi",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.48410038913697,
+        "recovery_days": 396,
+        "still_underwater": false,
+        "downside_deviation_pct": 9.277582352000167,
+        "sortino": 0.8855959647957361,
+        "std_dev_pct": 13.321085408669584,
+        "sharpe": 0.6167807833920388,
+        "worst_12m_pct": -4.730320166375468,
+        "best_12m_pct": 43.22615682035502,
+        "rolling_12m_positive_rate": 97.05882352941177,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 14.216189493991482
+      },
+      "components": {
+        "capacity": 85.66685714285714,
+        "cost": 47.77777777777777,
+        "churn": 92.97297297297297,
+        "downside": 75.70110921718384,
+        "consistency": 100.0,
+        "trailing_return": 29.311999999999998
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 4.999838137782531,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 3.629555937801121,
+        "beat_rate_pct": 98.14814814814815,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -0.12410177830621816,
+        "best_excess_12m_pct": 5.336426866729705,
+        "beta": 0.9159348042145454,
+        "jensen_alpha_pct": 3.240357804511154
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 8,
+      "code": "ITFEG1-GR",
+      "name": "ITI Focused",
+      "score": 74.13,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 612.2,
+        "expense_ratio": 0.91,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 1.07,
+        "fund_manager": "Dhimant Shah; Alok Ranjan",
+        "start_date": "2023-06-21"
+      },
+      "risk": {
+        "max_drawdown_pct": -18.438117957249133,
+        "recovery_days": 272,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.476855721631619,
+        "sortino": 1.1664118123419258,
+        "std_dev_pct": 15.836528923966709,
+        "sharpe": 0.8453077152529235,
+        "worst_12m_pct": 0.2624522885713354,
+        "best_12m_pct": 52.58819056766111,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 101,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 19.386740082255137
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 32.222222222222214,
+        "churn": 50.270270270270274,
+        "downside": 85.24411844099288,
+        "consistency": 100.0,
+        "trailing_return": 62.00199999999999
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 7.718399543623389,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 6.348117343641979,
+        "beat_rate_pct": 98.14814814814815,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -0.008511501942631838,
+        "best_excess_12m_pct": 12.85178274826566,
+        "beta": 1.0450311092034188,
+        "jensen_alpha_pct": 6.556598671475628
+      },
+      "flags": [
+        "turnover 1.07 - the book turns over faster than once a year",
+        "3.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 9,
+      "code": "HSHFEG-GR",
+      "name": "HSBC Focused",
+      "score": 72.98,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 1772.7,
+        "expense_ratio": 1.04,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.44,
+        "fund_manager": "Neelotpal Sahai; Sonal Gupta; Mayank Chaturvedi",
+        "start_date": "2020-07-29"
+      },
+      "risk": {
+        "max_drawdown_pct": -20.704015337096603,
+        "recovery_days": 377,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.023142159360388,
+        "sortino": 0.9255056037862821,
+        "std_dev_pct": 15.474496380607288,
+        "sharpe": 0.6592770187084103,
+        "worst_12m_pct": -2.9623322123537688,
+        "best_12m_pct": 43.09303134786322,
+        "rolling_12m_positive_rate": 91.17647058823529,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 16.201979839820858
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 17.77777777777777,
+        "churn": 84.32432432432432,
+        "downside": 77.11136790624197,
+        "consistency": 94.53781512605042,
+        "trailing_return": 38.024
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 7.404274919620191,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 6.033992719638781,
+        "beat_rate_pct": 72.22222222222221,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -4.761401817137734,
+        "best_excess_12m_pct": 9.017314406570055,
+        "beta": 1.0694406884759118,
+        "jensen_alpha_pct": 6.355483511121256
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2020 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 10,
+      "code": "DS730-GR",
+      "name": "DSP Focused",
+      "score": 71.37,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2642.0,
+        "expense_ratio": 1.08,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.29,
+        "fund_manager": "Bhavin Gandhi",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -15.813391807290177,
+        "recovery_days": 418,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.148622364147252,
+        "sortino": 0.8555333598193636,
+        "std_dev_pct": 14.30068089307519,
+        "sharpe": 0.6071378736197901,
+        "worst_12m_pct": -4.656419529837241,
+        "best_12m_pct": 47.719052900612446,
+        "rolling_12m_positive_rate": 85.29411764705883,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 14.682484988736832
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 13.333333333333314,
+        "churn": 92.43243243243244,
+        "downside": 74.33732070287175,
+        "consistency": 86.1344537815126,
+        "trailing_return": 27.053600000000007
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 3.6959076015242065,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 2.325625401542797,
+        "beat_rate_pct": 59.25925925925925,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -3.6464465009707903,
+        "best_excess_12m_pct": 5.010316266853487,
+        "beta": 0.9530074833734423,
+        "jensen_alpha_pct": 2.108063310849153
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    }
+  ],
+  "excluded": [
+    {
+      "rank": null,
+      "code": "8073-GR",
+      "name": "ICICI Pru Focused",
+      "score": 49.28,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 17763.5,
+        "expense_ratio": 1.22,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 2.33,
+        "fund_manager": "Vaibhav Dusad; Sharmila D'Silva",
+        "start_date": "2013-01-10"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.762951037030028,
+        "recovery_days": 272,
+        "still_underwater": false,
+        "downside_deviation_pct": 9.180666675232233,
+        "sortino": 1.2906379614835994,
+        "std_dev_pct": 13.302312116886544,
+        "sharpe": 0.8907411597823363,
+        "worst_12m_pct": 0.18482490272373475,
+        "best_12m_pct": 54.687957808379714,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 17.848916922782145
+      },
+      "components": {
+        "capacity": 64.473,
+        "cost": 0.0,
+        "churn": 0.0,
+        "downside": 87.31455426002077,
+        "consistency": 100.0,
+        "trailing_return": 49.4564
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 6.446367810280917,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 5.076085610299508,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": 0.9748594234317065,
+        "best_excess_12m_pct": 10.509300703869062,
+        "beta": 0.9393640582803514,
+        "jensen_alpha_pct": 4.795358311599161
+      },
+      "flags": [
+        "turnover 2.33 - the book turns over faster than once a year",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "expense ratio 1.22% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "CRDG-GR",
+      "name": "JM Focused",
+      "score": 43.19,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 289.0,
+        "expense_ratio": 1.25,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.84,
+        "fund_manager": "Satish Ramanathan; Asit Bhandarkar; Ruchi Fozdar; Deepak Gupta",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -19.498073384521852,
+        "recovery_days": 697,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.764782960659776,
+        "sortino": 0.7708992219528211,
+        "std_dev_pct": 16.285419389826462,
+        "sharpe": 0.5569068756363832,
+        "worst_12m_pct": -6.103434049662393,
+        "best_12m_pct": 49.63662479753066,
+        "rolling_12m_positive_rate": 76.47058823529412,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 15.069462030816428
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": 62.70270270270271,
+        "downside": 61.985575267841135,
+        "consistency": 73.52941176470588,
+        "trailing_return": 40.7524
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 2.402339274699994,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 1.0320570747185842,
+        "beat_rate_pct": 27.77777777777778,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -8.564573651455964,
+        "best_excess_12m_pct": 5.195134822818592,
+        "beta": 1.0923128183640436,
+        "jensen_alpha_pct": 1.4594393730684798
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "beat Nifty 500 on CAGR (+1.0 pp/yr) but won only 28% of rolling 12m windows - the edge is concentrated in a few periods, not repeated"
+      ],
+      "rejected_because": [
+        "AUM Rs 289 Cr below floor 500 Cr",
+        "expense ratio 1.25% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "MFGD-GRD",
+      "name": "Motilal Oswal Focused",
+      "score": 57.84,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1692.6,
+        "expense_ratio": 1.79,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.65,
+        "fund_manager": "Varun Sharma; Swapnil Mayekar; Ankit Agarwal; Rakesh Shetty; Atul Mehra",
+        "start_date": "2013-05-07"
+      },
+      "risk": {
+        "max_drawdown_pct": -31.25184679413232,
+        "recovery_days": 689,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.009083316642254,
+        "sortino": 0.7567387661172891,
+        "std_dev_pct": 16.640228455717324,
+        "sharpe": 0.5461306565243205,
+        "worst_12m_pct": -15.571687465826667,
+        "best_12m_pct": 42.78823557913607,
+        "rolling_12m_positive_rate": 58.82352941176471,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 15.087738891235581
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 0.0,
+        "churn": 72.97297297297297,
+        "downside": 56.1091533568428,
+        "consistency": 43.03539066771666,
+        "trailing_return": 27.432000000000002
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 7.169834354981308,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 5.7995521549998985,
+        "beat_rate_pct": 46.2962962962963,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -14.47066473388212,
+        "best_excess_12m_pct": 23.330209877122222,
+        "beta": 1.0774033760614032,
+        "jensen_alpha_pct": 6.15790794293291
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "beat Nifty 500 on CAGR (+5.8 pp/yr) but won only 46% of rolling 12m windows - the edge is concentrated in a few periods, not repeated"
+      ],
+      "rejected_because": [
+        "expense ratio 1.79% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "LCFEG1-GR",
+      "name": "LIC MF Focused",
+      "score": 29.42,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 172.6,
+        "expense_ratio": 2.93,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 1.82,
+        "fund_manager": "Mahesh Bendre",
+        "start_date": "2017-11-17"
+      },
+      "risk": {
+        "max_drawdown_pct": -21.116632931929335,
+        "recovery_days": null,
+        "still_underwater": true,
+        "downside_deviation_pct": 10.833195518210383,
+        "sortino": 0.3938646424803421,
+        "std_dev_pct": 15.227819082933772,
+        "sharpe": 0.2801985403465627,
+        "worst_12m_pct": -5.978083543558355,
+        "best_12m_pct": 34.81381215469612,
+        "rolling_12m_positive_rate": 73.52941176470588,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 10.266812679699576
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": 9.729729729729726,
+        "downside": 39.89774404133903,
+        "consistency": 69.32773109243698,
+        "trailing_return": 21.0512
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 3.28910976879484,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 1.9188275688134304,
+        "beat_rate_pct": 11.11111111111111,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -8.058147261050717,
+        "best_excess_12m_pct": 4.705839469064244,
+        "beta": 1.051119666748282,
+        "jensen_alpha_pct": 2.1554971998889707
+      },
+      "flags": [
+        "turnover 1.82 - the book turns over faster than once a year",
+        "has not recovered its previous NAV peak",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2017 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "beat Nifty 500 on CAGR (+1.9 pp/yr) but won only 11% of rolling 12m windows - the edge is concentrated in a few periods, not repeated"
+      ],
+      "rejected_because": [
+        "AUM Rs 173 Cr below floor 500 Cr",
+        "expense ratio 2.93% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "UNFFGRD-GR",
+      "name": "Union Focused",
+      "score": 50.19,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 447.8,
+        "expense_ratio": 1.27,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.42,
+        "fund_manager": "Pratik Dharmshi; Vinod Malviya",
+        "start_date": "2019-08-13"
+      },
+      "risk": {
+        "max_drawdown_pct": -17.00215672178289,
+        "recovery_days": 358,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.581241436255667,
+        "sortino": 0.6372069975419384,
+        "std_dev_pct": 14.646195309354686,
+        "sharpe": 0.4603544431471804,
+        "worst_12m_pct": -3.8994169096209896,
+        "best_12m_pct": 30.4642166344294,
+        "rolling_12m_positive_rate": 91.17647058823529,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 12.742441085862822
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": 85.4054054054054,
+        "downside": 73.05148917471858,
+        "consistency": 94.53781512605042,
+        "trailing_return": 26.380799999999997
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 6.33355489078149,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 4.96327269080008,
+        "beat_rate_pct": 74.07407407407408,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -8.690436022987559,
+        "best_excess_12m_pct": 9.770167857964296,
+        "beta": 0.9786778734740703,
+        "jensen_alpha_pct": 4.864557262088735
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2019 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "AUM Rs 448 Cr below floor 500 Cr",
+        "expense ratio 1.27% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "QULSDG-GR",
+      "name": "Quant Focused",
+      "score": 58.24,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 850.0,
+        "expense_ratio": 1.84,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": null,
+        "fund_manager": "Jignesh Shah; Sanjeev Sharma; Ankit A. Pande; Sandeep Tandon; Varun Pattani; Sameer Kate; Ayusha Kumbhat; Yug Tibrewal",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.020292466820603,
+        "recovery_days": 697,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.405332048547322,
+        "sortino": 0.7562437449240642,
+        "std_dev_pct": 16.25676030620268,
+        "sharpe": 0.5305614930672855,
+        "worst_12m_pct": -11.123688310713142,
+        "best_12m_pct": 50.993827991581675,
+        "rolling_12m_positive_rate": 61.76470588235294,
+        "rolling_windows": 102,
+        "years_of_history": 3.0718685831622174,
+        "cagr_pct": 14.625211020495875
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 0.0,
+        "churn": null,
+        "downside": 61.741317317361855,
+        "consistency": 51.11639801496992,
+        "trailing_return": 40.9592
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 2.0762499501324028,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 0.7059677501509931,
+        "beat_rate_pct": 29.629629629629626,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -8.84441563568472,
+        "best_excess_12m_pct": 9.977606279565299,
+        "beta": 1.0737663960310282,
+        "jensen_alpha_pct": 1.047485346899065
+      },
+      "flags": [
+        "no data for churn",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "beat Nifty 500 on CAGR (+0.7 pp/yr) but won only 30% of rolling 12m windows - the edge is concentrated in a few periods, not repeated"
+      ],
+      "rejected_because": [
+        "expense ratio 1.84% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "OBFED1-GR",
+      "name": "Old Bridge Focused",
+      "score": 70.96,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 3994.7,
+        "expense_ratio": 1.14,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.19,
+        "fund_manager": "Tarang Agrawal; Kenneth Andrade",
+        "start_date": "2024-01-25"
+      },
+      "risk": {
+        "max_drawdown_pct": -18.937644341801395,
+        "recovery_days": 470,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.399756388538902,
+        "sortino": 0.7554000725932412,
+        "std_dev_pct": 16.193563268116456,
+        "sharpe": 0.531777760142668,
+        "worst_12m_pct": -8.339828526890102,
+        "best_12m_pct": 23.788927335640132,
+        "rolling_12m_positive_rate": 83.33333333333334,
+        "rolling_windows": 78,
+        "years_of_history": 2.5845311430527036,
+        "cagr_pct": 14.611376803447552
+      },
+      "components": {
+        "capacity": 97.158,
+        "cost": 6.666666666666671,
+        "churn": 97.83783783783784,
+        "downside": 70.62921689616185,
+        "consistency": 83.33333333333334,
+        "trailing_return": 66.8376
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Axis Nifty 500 Index Fund",
+        "scheme_code": "152731",
+        "start": "2024-07-16",
+        "end": "2026-08-18",
+        "years": 2.088980150581793,
+        "fund_cagr_pct": 10.082683059322829,
+        "bench_cagr_pct": 1.3702821999814097,
+        "alpha_pct": 8.712400859341418,
+        "beat_rate_pct": 64.81481481481481,
+        "windows_compared": 54,
+        "worst_excess_12m_pct": -5.301765992041774,
+        "best_excess_12m_pct": 18.74449701729033,
+        "beta": 1.0072096475314345,
+        "jensen_alpha_pct": 8.745779492849561
+      },
+      "flags": [
+        "2.6y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 2.6y history, need 3y"
+      ]
+    }
+  ]
+}

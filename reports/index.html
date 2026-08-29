@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Indian mutual fund structural and risk screener reports.">
+  <title>MF Screener Reports</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to results</a>
+  <header class="hero">
+    <div class="shell">
+      <p class="eyebrow">Evidence before excitement</p>
+      <h1>Mutual Fund Screener</h1>
+      <p class="lede">Compare direct-growth equity funds using risk-adjusted evidence and structural quality—not a shiny trailing-return leaderboard.</p>
+    </div>
+  </header>
+
+  <main class="shell" id="results">
+    <section class="picker" aria-labelledby="picker-title">
+      <div>
+        <h2 id="picker-title">Choose a report</h2>
+        <p>Latest available run is selected automatically.</p>
+      </div>
+      <div class="controls">
+        <label for="category">Category</label>
+        <select id="category" disabled><option>Loading reports…</option></select>
+        <label for="run-date">Report date</label>
+        <select id="run-date" disabled><option>—</option></select>
+      </div>
+    </section>
+
+    <div id="status" class="status" role="status" aria-live="polite">Loading report index…</div>
+
+    <div id="report" hidden>
+      <section class="summary" aria-label="Report summary">
+        <article><span>Evaluated</span><strong id="evaluated">—</strong></article>
+        <article><span>Qualified</span><strong id="qualified">—</strong></article>
+        <article><span>Generated</span><strong id="generated">—</strong></article>
+        <article><span>Benchmark</span><strong id="benchmark">—</strong></article>
+      </section>
+
+      <aside id="warning" class="warning" hidden>
+        <strong>Short benchmark window.</strong>
+        Alpha and beat rate are descriptive, not predictive. The overlap is under three years.
+      </aside>
+
+      <section class="method">
+        <p><strong>How to read this:</strong> start with Jensen’s Alpha, then Sharpe, then rolling benchmark beat rate. Structural score remains separate so recent performance cannot quietly hijack the ranking.</p>
+      </section>
+
+      <section aria-labelledby="ranking-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">Qualified funds</p><h2 id="ranking-title">Report ranking</h2></div>
+          <p class="muted">Tap a row for full risk evidence.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Ranked mutual funds and screening metrics</caption>
+            <thead><tr>
+              <th scope="col">Rank &amp; fund</th>
+              <th scope="col">Jensen α</th>
+              <th scope="col">Sharpe</th>
+              <th scope="col">Beat rate</th>
+              <th scope="col">Score</th>
+              <th scope="col">AUM</th>
+              <th scope="col">Expense</th>
+            </tr></thead>
+            <tbody id="funds"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="details" class="details" aria-live="polite" hidden></section>
+
+      <details class="excluded-panel">
+        <summary>Show excluded funds (<span id="excluded-count">0</span>)</summary>
+        <ul id="excluded"></ul>
+      </details>
+
+      <footer>
+        <p><strong>Not investment advice.</strong> This is a hypothesis generator. Verify figures against the latest scheme factsheet and consider taxes, overlap, manager tenure, and your own risk capacity.</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

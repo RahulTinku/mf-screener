@@ -1,0 +1,1444 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-08-29",
+  "category": "Small Cap Fund",
+  "summary": {
+    "evaluated": 35,
+    "qualified": 22,
+    "shown": 10,
+    "benchmark": {
+      "label": "Nifty Smallcap 250",
+      "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+      "scheme_code": "148519",
+      "start": "2023-07-31",
+      "end": "2026-08-21",
+      "years": 3.058179329226557,
+      "fund_cagr_pct": 24.279373945217998,
+      "bench_cagr_pct": 16.956425607332704,
+      "alpha_pct": 7.322948337885293,
+      "beat_rate_pct": 99.00990099009901,
+      "windows_compared": 101,
+      "worst_excess_12m_pct": -0.7861347238526051,
+      "best_excess_12m_pct": 15.729514733038318,
+      "beta": 0.8948534621251552,
+      "jensen_alpha_pct": 8.474978557979622
+    },
+    "short_benchmark_window": false
+  },
+  "methodology": {
+    "weights": {
+      "capacity": 0.3,
+      "cost": 0.2,
+      "churn": 0.15,
+      "downside": 0.2,
+      "consistency": 0.1,
+      "trailing_return": 0.05
+    },
+    "thresholds": {
+      "min_years_history": 3.0,
+      "min_aum_cr": 500.0,
+      "max_aum_cr": 60000.0,
+      "max_expense_ratio": 1.2
+    },
+    "ranking_note": "The structural score does not include alpha. For fund selection, read Jensen's Alpha first, Sharpe second, then rolling benchmark beat rate."
+  },
+  "funds": [
+    {
+      "rank": 1,
+      "code": "RGSCD1-GR",
+      "name": "Invesco India Small Cap",
+      "score": 81.46,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 14474.7,
+        "expense_ratio": 0.41,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.33,
+        "fund_manager": "Aditya Khemani; Taher Badshah",
+        "start_date": "2018-10-30"
+      },
+      "risk": {
+        "max_drawdown_pct": -23.412127440904417,
+        "recovery_days": 507,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.72568171572139,
+        "sortino": 1.436416087841922,
+        "std_dev_pct": 17.72058252504507,
+        "sharpe": 1.031533467897185,
+        "worst_12m_pct": -4.758948893027104,
+        "best_12m_pct": 63.78772112382936,
+        "rolling_12m_positive_rate": 92.07920792079209,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 24.279373945217998
+      },
+      "components": {
+        "capacity": 71.0506,
+        "cost": 87.77777777777777,
+        "churn": 90.27027027027027,
+        "downside": 80.52850342481635,
+        "consistency": 95.82743988684584,
+        "trailing_return": 67.1992
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 24.279373945217998,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 7.322948337885293,
+        "beat_rate_pct": 99.00990099009901,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -0.7861347238526051,
+        "best_excess_12m_pct": 15.729514733038318,
+        "beta": 0.8948534621251552,
+        "jensen_alpha_pct": 8.474978557979622
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2018 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 2,
+      "code": "BASCDG-GR",
+      "name": "Bank Of India Small Cap",
+      "score": 81.34,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2819.4,
+        "expense_ratio": 0.44,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.9,
+        "fund_manager": "Alok Singh; Nav Bhardwaj",
+        "start_date": "2018-12-19"
+      },
+      "risk": {
+        "max_drawdown_pct": -27.083697361523672,
+        "recovery_days": 513,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.554136174278133,
+        "sortino": 1.3146045834249727,
+        "std_dev_pct": 18.737831177793744,
+        "sharpe": 0.9509280647265523,
+        "worst_12m_pct": -12.38718810829942,
+        "best_12m_pct": 59.63625696685244,
+        "rolling_12m_positive_rate": 75.24752475247524,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 23.81832953907226
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 84.44444444444444,
+        "churn": 59.45945945945946,
+        "downside": 76.27854388924521,
+        "consistency": 68.7981930824475,
+        "trailing_return": 67.8488
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 23.81832953907226,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 6.861903931739555,
+        "beat_rate_pct": 86.13861386138613,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -2.713569158388962,
+        "best_excess_12m_pct": 19.610021578910562,
+        "beta": 0.9427631335701638,
+        "jensen_alpha_pct": 7.489015400774893
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2018 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 3,
+      "code": "SU72PD-GR",
+      "name": "Sundaram Small Cap",
+      "score": 79.25,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 3922.3,
+        "expense_ratio": 0.73,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.337,
+        "fund_manager": "Rohit Seksaria; Shalav Saket",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -23.768563034188027,
+        "recovery_days": 584,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.752214584246644,
+        "sortino": 1.1638429102530397,
+        "std_dev_pct": 16.412930215977955,
+        "sharpe": 0.8333509887425578,
+        "worst_12m_pct": -7.261387193834123,
+        "best_12m_pct": 45.865130167673506,
+        "rolling_12m_positive_rate": 86.13861386138613,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 19.67773162364783
+      },
+      "components": {
+        "capacity": 97.36485714285715,
+        "cost": 52.22222222222222,
+        "churn": 89.89189189189189,
+        "downside": 72.96600928853105,
+        "consistency": 87.34087694483733,
+        "trailing_return": 55.7388
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 19.67773162364783,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 2.7213060163151255,
+        "beat_rate_pct": 74.25742574257426,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -13.467488411350061,
+        "best_excess_12m_pct": 11.162754532739905,
+        "beta": 0.8249744027037387,
+        "jensen_alpha_pct": 4.638960952470585
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 4,
+      "code": "EDSCD1-GR",
+      "name": "Edelweiss Small Cap",
+      "score": 78.71,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 6825.0,
+        "expense_ratio": 0.65,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.21,
+        "fund_manager": "Dhruv Bhatia; Trideep Bhattacharya; Raj Koradia",
+        "start_date": "2019-02-07"
+      },
+      "risk": {
+        "max_drawdown_pct": -22.859973195035256,
+        "recovery_days": 555,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.723762708747904,
+        "sortino": 1.0490474730993078,
+        "std_dev_pct": 16.099673221822357,
+        "sharpe": 0.7639151102866769,
+        "worst_12m_pct": -7.13439387759065,
+        "best_12m_pct": 49.44068160225568,
+        "rolling_12m_positive_rate": 80.19801980198021,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 18.298783644827886
+      },
+      "components": {
+        "capacity": 89.07142857142857,
+        "cost": 61.11111111111111,
+        "churn": 96.75675675675676,
+        "downside": 72.1900069045963,
+        "consistency": 78.85431400282887,
+        "trailing_return": 58.534000000000006
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 18.298783644827886,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 1.3423580374951811,
+        "beat_rate_pct": 83.16831683168317,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -10.24528461631597,
+        "best_excess_12m_pct": 8.564195331489731,
+        "beta": 0.8178649378284277,
+        "jensen_alpha_pct": 3.3379072966649304
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2019 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 5,
+      "code": "UNSMFGD-GR",
+      "name": "Union Small Cap",
+      "score": 77.63,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2401.9,
+        "expense_ratio": 0.79,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.42,
+        "fund_manager": "Pratik Dharmshi; Gaurav Chopra",
+        "start_date": "2014-06-10"
+      },
+      "risk": {
+        "max_drawdown_pct": -26.237113402061862,
+        "recovery_days": 502,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.639988208612861,
+        "sortino": 1.069693259384908,
+        "std_dev_pct": 18.45401988026632,
+        "sharpe": 0.7906463491157916,
+        "worst_12m_pct": -8.007642869550114,
+        "best_12m_pct": 40.83998969337799,
+        "rolling_12m_positive_rate": 82.17821782178217,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 20.590603444842802
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 45.55555555555555,
+        "churn": 85.4054054054054,
+        "downside": 73.43433147517975,
+        "consistency": 81.68316831683167,
+        "trailing_return": 57.0504
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 20.590603444842802,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 3.634177837510098,
+        "beat_rate_pct": 75.24752475247524,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -19.827784887013493,
+        "best_excess_12m_pct": 18.023343495616206,
+        "beta": 0.9261183904065288,
+        "jensen_alpha_pct": 4.443656196770963
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2014 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 6,
+      "code": "IDD340-GR",
+      "name": "Bandhan Small Cap",
+      "score": 77.53,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 31103.0,
+        "expense_ratio": 0.33,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.23,
+        "fund_manager": "Manish Gunwani; Kirthi Jain; Ritika Behera; Gaurav Satra",
+        "start_date": "2020-02-26"
+      },
+      "risk": {
+        "max_drawdown_pct": -22.778364514182257,
+        "recovery_days": 327,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.553966717954356,
+        "sortino": 1.6965904379201964,
+        "std_dev_pct": 17.370620065227005,
+        "sharpe": 1.2261473575308097,
+        "worst_12m_pct": -4.492165269188453,
+        "best_12m_pct": 80.65921301001889,
+        "rolling_12m_positive_rate": 91.2621359223301,
+        "rolling_windows": 103,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 27.298939891649752
+      },
+      "components": {
+        "capacity": 42.6764,
+        "cost": 96.66666666666666,
+        "churn": 95.67567567567568,
+        "downside": 91.92356612219935,
+        "consistency": 94.6601941747573,
+        "trailing_return": 63.768800000000006
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 27.298939891649752,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 10.342514284317048,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": 3.584164912532838,
+        "best_excess_12m_pct": 27.227140570717154,
+        "beta": 0.8990473877849626,
+        "jensen_alpha_pct": 11.44859406991701
+      },
+      "flags": [
+        "AUM Rs 31,103 Cr - verify it still holds genuine small caps and has not drifted to mid cap",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2020 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 7,
+      "code": "PRSCG1-GR",
+      "name": "PGIM India Small Cap",
+      "score": 77.4,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 1673.6,
+        "expense_ratio": 0.85,
+        "expense_ratio_date": "2026-06-30",
+        "portfolio_turnover": 0.56,
+        "fund_manager": "Vinay Paharia; Puneet Pal; Utsav Mehta; Vivek Sharma",
+        "start_date": "2021-07-29"
+      },
+      "risk": {
+        "max_drawdown_pct": -21.47239263803681,
+        "recovery_days": 336,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.968652175797587,
+        "sortino": 1.0748838742200957,
+        "std_dev_pct": 15.3128836791823,
+        "sharpe": 0.7699416773943374,
+        "worst_12m_pct": -3.4129692832764347,
+        "best_12m_pct": 41.26984126984128,
+        "rolling_12m_positive_rate": 92.07920792079209,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 17.790027345693993
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 38.88888888888887,
+        "churn": 77.83783783783784,
+        "downside": 81.20884888406042,
+        "consistency": 95.82743988684584,
+        "trailing_return": 42.5176
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 17.790027345693993,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 0.8336017383612884,
+        "beat_rate_pct": 77.22772277227723,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -19.768986750131592,
+        "best_excess_12m_pct": 11.240388463901773,
+        "beta": 0.7548896494256958,
+        "jensen_alpha_pct": 3.5191350600158913
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 8,
+      "code": "CASCDG-GR",
+      "name": "Canara Robeco Small Cap",
+      "score": 73.99,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 14230.8,
+        "expense_ratio": 0.44,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.3,
+        "fund_manager": "Pranav Gokhale; Shridatta Bhandwaldar",
+        "start_date": "2019-02-15"
+      },
+      "risk": {
+        "max_drawdown_pct": -23.613209583423266,
+        "recovery_days": 687,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.883836516654538,
+        "sortino": 0.7392717189345382,
+        "std_dev_pct": 16.152688871039167,
+        "sharpe": 0.5438960856205136,
+        "worst_12m_pct": -8.791448516579404,
+        "best_12m_pct": 47.984137475214794,
+        "rolling_12m_positive_rate": 73.26732673267327,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 14.785384249204236
+      },
+      "components": {
+        "capacity": 71.5384,
+        "cost": 84.44444444444444,
+        "churn": 91.89189189189189,
+        "downside": 61.85060708028152,
+        "consistency": 68.95332390381895,
+        "trailing_return": 51.869200000000006
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 14.785384249204236,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": -2.171041358128468,
+        "beat_rate_pct": 76.23762376237624,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -11.382789887563895,
+        "best_excess_12m_pct": 6.011449746117636,
+        "beta": 0.8298810573982756,
+        "jensen_alpha_pct": -0.30714581911457195
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2019 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "TRAILS Nifty Smallcap 250 by 2.2 pp/yr over the 3.1y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 9,
+      "code": "UTSPG1-GR",
+      "name": "UTI Small Cap",
+      "score": 73.14,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 5263.0,
+        "expense_ratio": 0.86,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.4,
+        "fund_manager": "Nitin Jain",
+        "start_date": "2020-12-22"
+      },
+      "risk": {
+        "max_drawdown_pct": -22.3367872138697,
+        "recovery_days": 558,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.054006975434177,
+        "sortino": 0.8828914393548509,
+        "std_dev_pct": 16.57477734101614,
+        "sharpe": 0.6420828074835573,
+        "worst_12m_pct": -6.99493031752223,
+        "best_12m_pct": 46.49052462752712,
+        "rolling_12m_positive_rate": 82.17821782178217,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 16.642379568534494
+      },
+      "components": {
+        "capacity": 93.53428571428572,
+        "cost": 37.777777777777764,
+        "churn": 86.48648648648648,
+        "downside": 69.30309261669849,
+        "consistency": 81.68316831683167,
+        "trailing_return": 50.392399999999995
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 16.642379568534494,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": -0.31404603879821025,
+        "beat_rate_pct": 80.19801980198021,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -12.592257461124575,
+        "best_excess_12m_pct": 12.204704745040441,
+        "beta": 0.8439465869087066,
+        "jensen_alpha_pct": 1.3957415725069051
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2020 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "TRAILS Nifty Smallcap 250 by 0.3 pp/yr over the 3.1y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 10,
+      "code": "BS295GZ-GR",
+      "name": "ABSL Small Cap",
+      "score": 71.95,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 5865.2,
+        "expense_ratio": 0.77,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.48,
+        "fund_manager": "Abhinav Khandelwal; Dhaval Joshi",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -26.167297927402487,
+        "recovery_days": 607,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.337726432708788,
+        "sortino": 0.9388072269138523,
+        "std_dev_pct": 16.909422993072116,
+        "sharpe": 0.6849876984837737,
+        "worst_12m_pct": -7.831658849855927,
+        "best_12m_pct": 42.8780516777157,
+        "rolling_12m_positive_rate": 73.26732673267327,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 17.582746738713073
+      },
+      "components": {
+        "capacity": 91.81371428571428,
+        "cost": 47.77777777777777,
+        "churn": 82.16216216216216,
+        "downside": 67.20174147008565,
+        "consistency": 68.95332390381895,
+        "trailing_return": 43.872
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 17.582746738713073,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 0.6263211313803687,
+        "beat_rate_pct": 68.31683168316832,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -16.91388955119455,
+        "best_excess_12m_pct": 11.875189549856422,
+        "beta": 0.8595173613287771,
+        "jensen_alpha_pct": 2.1655087111034224
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    }
+  ],
+  "excluded": [
+    {
+      "rank": null,
+      "code": "SCAG-GR",
+      "name": "Nippon India Small Cap",
+      "score": 55.36,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 78956.7,
+        "expense_ratio": 0.54,
+        "expense_ratio_date": "2026-06-30",
+        "portfolio_turnover": 0.21,
+        "fund_manager": "Samir Rachh; Kinjal Desai; Amber Singhania",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.20871251612664,
+        "recovery_days": 636,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.103886049211557,
+        "sortino": 0.9700317870944228,
+        "std_dev_pct": 16.39659555449063,
+        "sharpe": 0.7160726857038516,
+        "worst_12m_pct": -8.87294436541406,
+        "best_12m_pct": 55.78627595604504,
+        "rolling_12m_positive_rate": 73.26732673267327,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 17.74115421510394
+      },
+      "components": {
+        "capacity": 8.417320000000002,
+        "cost": 73.33333333333333,
+        "churn": 96.75675675675676,
+        "downside": 67.6966082162796,
+        "consistency": 68.95332390381895,
+        "trailing_return": 64.3428
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 17.74115421510394,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 0.7847286077712354,
+        "beat_rate_pct": 81.1881188118812,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -4.137558059907896,
+        "best_excess_12m_pct": 6.3126904439293146,
+        "beta": 0.8474053162508477,
+        "jensen_alpha_pct": 2.456620908343284
+      },
+      "flags": [
+        "AUM Rs 78,957 Cr - verify it still holds genuine small caps and has not drifted to mid cap",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "AUM Rs 78,957 Cr above small cap capacity ceiling 60,000 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "HMEG-GR",
+      "name": "HSBC Small Cap Equity",
+      "score": 40.73,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 298.4,
+        "expense_ratio": 1.09,
+        "expense_ratio_date": "2022-10-31",
+        "portfolio_turnover": 0.33,
+        "fund_manager": "Ankur Arora",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 12.222222222222214,
+        "churn": 90.27027027027027,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 10.524840000000001
+      },
+      "benchmark": null,
+      "flags": [
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history",
+        "AUM Rs 298 Cr below floor 500 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "LCSCG1-GR",
+      "name": "LIC Small Cap",
+      "score": 61.45,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 758.0,
+        "expense_ratio": 1.44,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.77,
+        "fund_manager": "Dikshit Mittal",
+        "start_date": "2017-06-21"
+      },
+      "risk": {
+        "max_drawdown_pct": -27.01344937735326,
+        "recovery_days": 579,
+        "still_underwater": false,
+        "downside_deviation_pct": 14.031182518056218,
+        "sortino": 0.9799774432524724,
+        "std_dev_pct": 19.060500080239546,
+        "sharpe": 0.7213998747130832,
+        "worst_12m_pct": -16.39919312147199,
+        "best_12m_pct": 63.339698046181184,
+        "rolling_12m_positive_rate": 64.35643564356435,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 19.75024236985352
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 0.0,
+        "churn": 66.48648648648648,
+        "downside": 68.1800924343196,
+        "consistency": 48.22448808896624,
+        "trailing_return": 60.42000000000001
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 19.75024236985352,
+        "bench_cagr_pct": 16.956425607332704,
+        "alpha_pct": 2.793816762520816,
+        "beat_rate_pct": 62.37623762376238,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -7.766836503854946,
+        "best_excess_12m_pct": 16.15335282376411,
+        "beta": 0.9507339146976441,
+        "jensen_alpha_pct": 3.333596961100586
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2017 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "expense ratio 1.44% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "BPSCDG-GR",
+      "name": "Baroda BNP Paribas Small Cap",
+      "score": 66.42,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1287.5,
+        "expense_ratio": 0.79,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.99,
+        "fund_manager": "Paresh Jain; Himanshu Singh",
+        "start_date": "2023-10-30"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.998301930365564,
+        "recovery_days": 674,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.861940757005181,
+        "sortino": 0.6886197607931177,
+        "std_dev_pct": 17.06232968474151,
+        "sharpe": 0.5190959693707465,
+        "worst_12m_pct": -9.518699142814457,
+        "best_12m_pct": 40.19206580549843,
+        "rolling_12m_positive_rate": 64.04494382022472,
+        "rolling_windows": 89,
+        "years_of_history": 2.8035592060232717,
+        "cagr_pct": 14.856986567424158
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 45.55555555555555,
+        "churn": 54.5945945945946,
+        "downside": 61.51621169949314,
+        "consistency": 55.77849117174959,
+        "trailing_return": 24.7892
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-11-01",
+        "end": "2026-08-21",
+        "years": 2.8035592060232717,
+        "fund_cagr_pct": 14.856986567424158,
+        "bench_cagr_pct": 16.31404673405732,
+        "alpha_pct": -1.4570601666331626,
+        "beat_rate_pct": 66.29213483146067,
+        "windows_compared": 89,
+        "worst_excess_12m_pct": -8.820343881416221,
+        "best_excess_12m_pct": 5.813214241646659,
+        "beta": 0.8496775623801143,
+        "jensen_alpha_pct": 0.09337248015575561
+      },
+      "flags": [
+        "2.8y history - not tested across a full cycle",
+        "TRAILS Nifty Smallcap 250 by 1.5 pp/yr over the 2.8y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": [
+        "only 2.8y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "QTSCGP-GR",
+      "name": "Quantum Small Cap",
+      "score": 64.77,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 254.1,
+        "expense_ratio": 0.7,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.1329,
+        "fund_manager": "Chirag Mehta; Abhilasha Satale",
+        "start_date": "2023-11-03"
+      },
+      "risk": {
+        "max_drawdown_pct": -18.20987654320988,
+        "recovery_days": 277,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.09530006573438,
+        "sortino": 0.7619951232954003,
+        "std_dev_pct": 14.401902778885548,
+        "sharpe": 0.5341356302981931,
+        "worst_12m_pct": -1.634241245136181,
+        "best_12m_pct": 25.098039215686274,
+        "rolling_12m_positive_rate": 96.5909090909091,
+        "rolling_windows": 88,
+        "years_of_history": 2.7980835044490076,
+        "cagr_pct": 13.692569418293331
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 55.55555555555555,
+        "churn": 100.0,
+        "downside": 78.30776185884491,
+        "consistency": 100.0,
+        "trailing_return": 19.938560000000003
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-11-03",
+        "end": "2026-08-21",
+        "years": 2.7980835044490076,
+        "fund_cagr_pct": 13.692569418293331,
+        "bench_cagr_pct": 15.485206284946695,
+        "alpha_pct": -1.792636866653364,
+        "beat_rate_pct": 88.63636363636364,
+        "windows_compared": 88,
+        "worst_excess_12m_pct": -16.292106599400505,
+        "best_excess_12m_pct": 13.998811200439686,
+        "beta": 0.691340655111126,
+        "jensen_alpha_pct": 1.1350606913941128
+      },
+      "flags": [
+        "2.8y history - not tested across a full cycle",
+        "TRAILS Nifty Smallcap 250 by 1.8 pp/yr over the 2.8y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": [
+        "only 2.8y history, need 3y",
+        "AUM Rs 254 Cr below floor 500 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "MOSCGD-GR",
+      "name": "Motilal Oswal Small Cap",
+      "score": 74.94,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 7604.5,
+        "expense_ratio": 0.82,
+        "expense_ratio_date": "2026-06-30",
+        "portfolio_turnover": 0.61,
+        "fund_manager": "Varun Sharma; Swapnil Mayekar; Ajay Khandelwal; Rakesh Shetty; Bhalchandra Shinde",
+        "start_date": "2023-12-26"
+      },
+      "risk": {
+        "max_drawdown_pct": -23.69386719410793,
+        "recovery_days": 506,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.409261897058942,
+        "sortino": 1.4102034058753672,
+        "std_dev_pct": 17.47136342011477,
+        "sharpe": 1.0016152128965894,
+        "worst_12m_pct": -6.834515477476632,
+        "best_12m_pct": 47.749400170530045,
+        "rolling_12m_positive_rate": 90.12345679012346,
+        "rolling_windows": 81,
+        "years_of_history": 2.64476386036961,
+        "cagr_pct": 23.49958339163194
+      },
+      "components": {
+        "capacity": 86.84428571428572,
+        "cost": 42.222222222222214,
+        "churn": 75.13513513513514,
+        "downside": 80.13084107831494,
+        "consistency": 93.03350970017637,
+        "trailing_return": 76.8444
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2023-12-29",
+        "end": "2026-08-21",
+        "years": 2.64476386036961,
+        "fund_cagr_pct": 23.49958339163194,
+        "bench_cagr_pct": 10.620821238804613,
+        "alpha_pct": 12.878762152827328,
+        "beat_rate_pct": 98.76543209876543,
+        "windows_compared": 81,
+        "worst_excess_12m_pct": -1.9657376831974882,
+        "best_excess_12m_pct": 25.84696483995139,
+        "beta": 0.8437686667049643,
+        "jensen_alpha_pct": 13.60067921588379
+      },
+      "flags": [
+        "2.6y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 2.6y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "JMSCDG-GR",
+      "name": "JM Small Cap",
+      "score": 65.39,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 868.3,
+        "expense_ratio": 0.95,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.64,
+        "fund_manager": "Satish Ramanathan; Asit Bhandarkar; Ruchi Fozdar; Deepak Gupta",
+        "start_date": "2024-06-18"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.360035258774225,
+        "recovery_days": 631,
+        "still_underwater": false,
+        "downside_deviation_pct": 15.11720594369892,
+        "sortino": 0.21209603417866849,
+        "std_dev_pct": 20.72267200874717,
+        "sharpe": 0.15472422799373253,
+        "worst_12m_pct": -9.590053157942169,
+        "best_12m_pct": 19.757794125006246,
+        "rolling_12m_positive_rate": 56.14035087719298,
+        "rolling_windows": 57,
+        "years_of_history": 2.1574264202600957,
+        "cagr_pct": 9.206299428520737
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 27.777777777777786,
+        "churn": 73.51351351351352,
+        "downside": 55.260424099056245,
+        "consistency": 50.0,
+        "trailing_return": 55.148799999999994
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2024-06-24",
+        "end": "2026-08-21",
+        "years": 2.1574264202600957,
+        "fund_cagr_pct": 9.206299428520737,
+        "bench_cagr_pct": 3.5359708262135303,
+        "alpha_pct": 5.670328602307206,
+        "beat_rate_pct": 71.9298245614035,
+        "windows_compared": 57,
+        "worst_excess_12m_pct": -3.9376582809161564,
+        "best_excess_12m_pct": 12.317946389219369,
+        "beta": 1.051807427474308,
+        "jensen_alpha_pct": 5.797983615022728
+      },
+      "flags": [
+        "2.2y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 2.2y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "TSSCDG-GR",
+      "name": "Trustmf Small Cap",
+      "score": 78.23,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 2859.8,
+        "expense_ratio": 0.45,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 1.99,
+        "fund_manager": "Mihir Vora; Saurabh Kataria; Aakash Manghani",
+        "start_date": "2024-11-04"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.02183803457689,
+        "recovery_days": 293,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.473502862514492,
+        "sortino": 1.0449093364846649,
+        "std_dev_pct": 18.52708249876007,
+        "sharpe": 0.7598923865717371,
+        "worst_12m_pct": -0.7279344858962755,
+        "best_12m_pct": 36.086529006882984,
+        "rolling_12m_positive_rate": 97.43589743589743,
+        "rolling_windows": 39,
+        "years_of_history": 1.7905544147843941,
+        "cagr_pct": 20.07858893619425
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 83.33333333333333,
+        "churn": 0.5405405405405475,
+        "downside": 82.39554776494049,
+        "consistency": 100.0,
+        "trailing_return": 100.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2024-11-05",
+        "end": "2026-08-21",
+        "years": 1.7905544147843941,
+        "fund_cagr_pct": 20.07858893619425,
+        "bench_cagr_pct": 2.101040352357453,
+        "alpha_pct": 17.9775485838368,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 39,
+        "worst_excess_12m_pct": 6.193653995395976,
+        "best_excess_12m_pct": 25.691502344329418,
+        "beta": 0.9140991385111564,
+        "jensen_alpha_pct": 17.642624591194064
+      },
+      "flags": [
+        "turnover 1.99 - the book turns over faster than once a year",
+        "1.8y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 1.8y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "MASCD1-GR",
+      "name": "Mirae Small Cap",
+      "score": 89.84,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 5220.9,
+        "expense_ratio": 0.34,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.27,
+        "fund_manager": "Varun Goel",
+        "start_date": "2025-01-31"
+      },
+      "risk": {
+        "max_drawdown_pct": -15.106488360574543,
+        "recovery_days": 227,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.523990332324129,
+        "sortino": 1.1302426353072519,
+        "std_dev_pct": 15.642404715909365,
+        "sharpe": 0.760411380678343,
+        "worst_12m_pct": 4.890100528199004,
+        "best_12m_pct": 23.764157933735586,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 27,
+        "years_of_history": 1.5441478439425051,
+        "cagr_pct": 17.894662567154064
+      },
+      "components": {
+        "capacity": 93.65457142857143,
+        "cost": 95.55555555555556,
+        "churn": 93.51351351351352,
+        "downside": 85.50404392178753,
+        "consistency": 100.0,
+        "trailing_return": 30.138399999999997
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2025-02-03",
+        "end": "2026-08-21",
+        "years": 1.5441478439425051,
+        "fund_cagr_pct": 17.894662567154064,
+        "bench_cagr_pct": 10.786020585437761,
+        "alpha_pct": 7.108641981716303,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 27,
+        "worst_excess_12m_pct": 3.8741618788282075,
+        "best_excess_12m_pct": 13.949528899583832,
+        "beta": 0.8160683558863913,
+        "jensen_alpha_pct": 7.988942616757447
+      },
+      "flags": [
+        "1.5y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 1.5y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "BJSCDG-GR",
+      "name": "Bajaj Finserv Small Cap",
+      "score": 73.33,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 2363.7,
+        "expense_ratio": 0.95,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.83,
+        "fund_manager": "Nimesh Chandan; Siddharth Chaudhary; Sorbh Gupta",
+        "start_date": "2025-07-18"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.21891540996705,
+        "recovery_days": 175,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.176607397509954,
+        "sortino": 0.656571367215068,
+        "std_dev_pct": 16.14266810455033,
+        "sharpe": 0.4545865870673903,
+        "worst_12m_pct": 8.309999999999995,
+        "best_12m_pct": 21.209866042951298,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 4,
+        "years_of_history": 1.08145106091718,
+        "cagr_pct": 13.338240399809154
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 27.777777777777786,
+        "churn": 63.24324324324325,
+        "downside": 77.6095227869178,
+        "consistency": 100.0,
+        "trailing_return": 55.350399999999986
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": "2025-07-22",
+        "end": "2026-08-21",
+        "years": 1.08145106091718,
+        "fund_cagr_pct": 13.338240399809154,
+        "bench_cagr_pct": 3.3229175552421664,
+        "alpha_pct": 10.015322844566988,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 4,
+        "worst_excess_12m_pct": 7.87169200298754,
+        "best_excess_12m_pct": 10.692982350135182,
+        "beta": 0.9125545216525699,
+        "jensen_alpha_pct": 9.78122408960963
+      },
+      "flags": [
+        "1.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 1.1y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "HOHSCDG-GR",
+      "name": "Helios Small Cap",
+      "score": 76.35,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1455.1,
+        "expense_ratio": 0.82,
+        "expense_ratio_date": "2026-06-30",
+        "portfolio_turnover": 0.13,
+        "fund_manager": "Alok Bahl; Pratik Singh",
+        "start_date": "2025-11-27"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 42.222222222222214,
+        "churn": 100.0,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "SASCDG-GR",
+      "name": "Samco Small Cap",
+      "score": 21.82,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 170.3,
+        "expense_ratio": 1.63,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": null,
+        "fund_manager": "Nirali Bhansali; Dhawal Dhanani; Umeshkumar Mehta; Vishal Shinde",
+        "start_date": "2025-12-04"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": null,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for churn",
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history",
+        "AUM Rs 170 Cr below floor 500 Cr",
+        "expense ratio 1.63% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "INSCG1-GR",
+      "name": "Groww Small Cap",
+      "score": 79.19,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 573.3,
+        "expense_ratio": 0.59,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": null,
+        "fund_manager": "Anupam Tiwari; Saptarshee Chatterjee; Nikhil Satam; Gagan Thareja",
+        "start_date": "2026-01-29"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 67.77777777777777,
+        "churn": null,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Nippon India Nifty Smallcap 250 Index Fund",
+        "scheme_code": "148519",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for churn",
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history"
+      ]
+    }
+  ]
+}

@@ -586,3 +586,46 @@ def test_report_shows_beta_and_jensen_alpha_alongside_naive_alpha():
     assert "Jensen" in out
     assert "Beta" in out or "beta" in out
     assert "Sharpe" in out
+
+
+# ------------------------------------------------------ structured web reports
+
+
+def test_json_report_is_browser_safe_and_preserves_metric_priority(tmp_path):
+    import json
+
+    from mfscreener.json_report import build_report, update_manifest, write_report
+
+    fund = _series([100 * (1.0004 ** i) for i in range(1200)])
+    bench = _series([100 * (1.0003 ** i) for i in range(1200)])
+    comparison = metrics.compare(
+        fund, bench, label="Test Index", scheme_name="Test Index Fund", scheme_code="42"
+    )
+    scored = score_one(
+        Fundamentals(code="X", name="Web Fund", aum_raw=30_000.0,
+                     expense_ratio=0.50, portfolio_turnover=None),
+        metrics.compute(fund), Thresholds(), DEFAULT_WEIGHTS, benchmark=comparison,
+    )
+
+    payload = build_report(
+        [scored], [], category="Mid Cap Fund", weights=DEFAULT_WEIGHTS,
+        thresholds=Thresholds(), top_n=5,
+    )
+    report_path = tmp_path / "mid-cap-fund-2026-08-29.json"
+    write_report(report_path, payload)
+    manifest_path = update_manifest(tmp_path)
+
+    raw = report_path.read_text()
+    parsed = json.loads(raw, parse_constant=lambda value: pytest.fail(value))
+    manifest = json.loads(manifest_path.read_text())
+
+    assert "NaN" not in raw
+    assert parsed["funds"][0]["components"]["churn"] is None
+    assert parsed["funds"][0]["benchmark"]["jensen_alpha_pct"] is not None
+    assert parsed["funds"][0]["risk"]["sharpe"] is not None
+    assert "Jensen's Alpha first" in parsed["methodology"]["ranking_note"]
+    assert manifest["reports"] == [{
+        "category": "Mid Cap Fund",
+        "generated_on": dt.date.today().isoformat(),
+        "file": report_path.name,
+    }]

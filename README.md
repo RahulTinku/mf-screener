@@ -22,7 +22,9 @@ python run.py --category "Small Cap Fund"
 
 No packages to install — uses Python's standard library only.
 
-Output: a ranked markdown report at `reports/small-cap-fund-YYYY-MM-DD.md`, plus a short summary in the terminal.
+Output: a ranked Markdown report and a structured JSON report at
+`reports/{category}-YYYY-MM-DD.{md,json}`, plus a short summary in the terminal.
+The JSON report is automatically added to the static viewer's manifest.
 
 The first run downloads scheme data and may take 1–3 minutes depending on category size.
 
@@ -137,7 +139,55 @@ python run.py --category "ELSS" --no-benchmark
 python run.py --category "Flexi Cap Fund" --top 5
 ```
 
-Report saves to `reports/{category}-{date}.md` automatically.
+Report saves to `reports/{category}-{date}.md` and `.json` automatically.
+
+### Open the report viewer locally
+
+From the repository root, generate at least one report:
+
+```bash
+# macOS / Linux
+python3 run.py --category "Flexi Cap Fund" --top 5 --common-window
+
+# Windows
+python run.py --category "Flexi Cap Fund" --top 5 --common-window
+```
+
+Then start a local web server:
+
+```bash
+# macOS / Linux
+python3 -m http.server 8000 --directory reports
+
+# Windows
+python -m http.server 8000 --directory reports
+```
+
+Keep that terminal running. In a second terminal, open the viewer:
+
+```bash
+# macOS
+open http://localhost:8000
+
+# Linux
+xdg-open http://localhost:8000
+
+# Windows (Command Prompt)
+start http://localhost:8000
+```
+
+Or visit <http://localhost:8000> manually. Choose a category and, when multiple
+runs exist, a report date. Press `Ctrl+C` in the server terminal when finished.
+
+Do not open `reports/index.html` directly with `file://`; browsers block the
+JSON requests used to load the report data.
+
+### Host the viewer publicly
+
+Use `reports` as the publish directory on Netlify, Cloudflare Pages, Render
+Static Sites, or any ordinary static host. No build command is required. Each
+screener run updates `reports/index.json`, so committed JSON reports appear in
+the category selector without editing the page.
 
 ---
 

@@ -9,6 +9,8 @@ from pathlib import Path
 from typing import List, Optional, Sequence
 
 from . import metrics
+from .json_report import build_report as build_json_report
+from .json_report import update_manifest, write_report as write_json_report
 from .report import render
 from .scoring import DEFAULT_WEIGHTS, Scored, Thresholds, rank, score_one, validate_weights
 from .sources import (
@@ -259,9 +261,22 @@ def run(argv: Optional[Sequence[str]] = None) -> int:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(report)
 
+    json_path = out_path.with_suffix(".json")
+    json_report = build_json_report(
+        ranked,
+        rejected,
+        category=args.category,
+        weights=weights,
+        thresholds=thresholds,
+        top_n=args.top,
+    )
+    write_json_report(json_path, json_report)
+    manifest_path = update_manifest(out_path.parent)
+
     LOG.info("%s evaluated, %s qualified, %s excluded",
              len(scored), len(ranked), len(rejected))
-    print(f"report written to {out_path}")
+    print(f"reports written to {out_path} and {json_path}")
+    print(f"web manifest updated at {manifest_path}")
     for s in ranked[: args.top]:
         aum = s.fundamentals.aum_cr
         aum_str = f"{aum:>9,.0f}" if aum is not None else "      n/a"

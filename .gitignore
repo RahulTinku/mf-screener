@@ -35,6 +35,7 @@ htmlcov/
 
 # Personal reports — never commit financial data
 reports/*.html
+!reports/index.html
 reports/rahul-*
 reports/household-*
 

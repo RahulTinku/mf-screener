@@ -1,0 +1,1199 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-08-29",
+  "category": "Mid Cap Fund",
+  "summary": {
+    "evaluated": 33,
+    "qualified": 24,
+    "shown": 10,
+    "benchmark": {
+      "label": "Nifty Midcap 150",
+      "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+      "scheme_code": "148726",
+      "start": "2023-07-31",
+      "end": "2026-08-21",
+      "years": 3.058179329226557,
+      "fund_cagr_pct": 20.33210027942971,
+      "bench_cagr_pct": 18.170024175762833,
+      "alpha_pct": 2.1620761036668767,
+      "beat_rate_pct": 73.26732673267327,
+      "windows_compared": 101,
+      "worst_excess_12m_pct": -8.99262504135303,
+      "best_excess_12m_pct": 11.275954038620519,
+      "beta": 0.9297937127318839,
+      "jensen_alpha_pct": 3.016488317010399
+    },
+    "short_benchmark_window": false
+  },
+  "methodology": {
+    "weights": {
+      "capacity": 0.3,
+      "cost": 0.2,
+      "churn": 0.15,
+      "downside": 0.2,
+      "consistency": 0.1,
+      "trailing_return": 0.05
+    },
+    "thresholds": {
+      "min_years_history": 3.0,
+      "min_aum_cr": 500.0,
+      "max_aum_cr": 60000.0,
+      "max_expense_ratio": 1.2
+    },
+    "ranking_note": "The structural score does not include alpha. For fund selection, read Jensen's Alpha first, Sharpe second, then rolling benchmark beat rate."
+  },
+  "funds": [
+    {
+      "rank": 1,
+      "code": "IDD361-GR",
+      "name": "Bandhan Midcap",
+      "score": 86.35,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2403.2,
+        "expense_ratio": 0.5,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.29,
+        "fund_manager": "Harshal Joshi; Ritu Modi; Ritika Behera; Gaurav Satra",
+        "start_date": "2022-08-18"
+      },
+      "risk": {
+        "max_drawdown_pct": -22.71260539190173,
+        "recovery_days": 610,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.763261714063786,
+        "sortino": 1.2183780849060513,
+        "std_dev_pct": 16.390143551659293,
+        "sharpe": 0.8744340910899934,
+        "worst_12m_pct": -4.805480025099351,
+        "best_12m_pct": 56.63754710517301,
+        "rolling_12m_positive_rate": 90.29126213592234,
+        "rolling_windows": 103,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 20.33210027942971
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 77.77777777777777,
+        "churn": 92.43243243243244,
+        "downside": 72.855321022944,
+        "consistency": 93.2732316227462,
+        "trailing_return": 60.54200000000001
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 20.33210027942971,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 2.1620761036668767,
+        "beat_rate_pct": 73.26732673267327,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -8.99262504135303,
+        "best_excess_12m_pct": 11.275954038620519,
+        "beta": 0.9297937127318839,
+        "jensen_alpha_pct": 3.016488317010399
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 2,
+      "code": "BPMCDG-GR",
+      "name": "Baroda BNP Paribas Mid Cap",
+      "score": 86.3,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2584.1,
+        "expense_ratio": 0.48,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.49,
+        "fund_manager": "Rohan Korde; Ankeet Pandya",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -18.63500446738806,
+        "recovery_days": 412,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.977110019355777,
+        "sortino": 1.2359617995344112,
+        "std_dev_pct": 15.044687133111886,
+        "sharpe": 0.9017993217918041,
+        "worst_12m_pct": -3.9403310173776185,
+        "best_12m_pct": 53.79115295308819,
+        "rolling_12m_positive_rate": 91.0891089108911,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 19.56728865321018
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 80.0,
+        "churn": 81.62162162162163,
+        "downside": 80.9130888157696,
+        "consistency": 94.41301272984443,
+        "trailing_return": 48.751999999999995
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 19.56728865321018,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 1.3972644774473473,
+        "beat_rate_pct": 69.3069306930693,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -3.026471740118854,
+        "best_excess_12m_pct": 7.944739486966522,
+        "beta": 0.8574054537460468,
+        "jensen_alpha_pct": 3.1326435526898884
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 3,
+      "code": "CAMDDG-GR",
+      "name": "Canara Robeco Mid Cap",
+      "score": 85.26,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 4977.2,
+        "expense_ratio": 0.5,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.53,
+        "fund_manager": "Pranav Gokhale; Shridatta Bhandwaldar",
+        "start_date": "2022-12-02"
+      },
+      "risk": {
+        "max_drawdown_pct": -21.2403951701427,
+        "recovery_days": 330,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.433934176263614,
+        "sortino": 1.1779867633336973,
+        "std_dev_pct": 15.993183246090148,
+        "sharpe": 0.8421727498032695,
+        "worst_12m_pct": -1.4843320505772417,
+        "best_12m_pct": 52.397558849171745,
+        "rolling_12m_positive_rate": 99.00990099009901,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 19.46902311246732
+      },
+      "components": {
+        "capacity": 94.35085714285714,
+        "cost": 77.77777777777777,
+        "churn": 79.45945945945945,
+        "downside": 83.16252448693417,
+        "consistency": 100.0,
+        "trailing_return": 56.901999999999994
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 19.46902311246732,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 1.2989989367044856,
+        "beat_rate_pct": 90.0990099009901,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -1.2493479715854008,
+        "best_excess_12m_pct": 7.251849143306611,
+        "beta": 0.9154753795309036,
+        "jensen_alpha_pct": 2.327665611260567
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 4,
+      "code": "RGMCD1-GR",
+      "name": "Invesco India Midcap",
+      "score": 83.12,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 14721.4,
+        "expense_ratio": 0.48,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.31,
+        "fund_manager": "Aditya Khemani",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -20.07473629440424,
+        "recovery_days": 172,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.816808777658645,
+        "sortino": 1.6589166575309775,
+        "std_dev_pct": 16.911131637167387,
+        "sharpe": 1.159183272929671,
+        "worst_12m_pct": 4.490567867707673,
+        "best_12m_pct": 62.451745056330246,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 25.603100920116194
+      },
+      "components": {
+        "capacity": 70.5572,
+        "cost": 80.0,
+        "churn": 91.35135135135135,
+        "downside": 94.31527762551629,
+        "consistency": 100.0,
+        "trailing_return": 67.8076
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 25.603100920116194,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 7.433076744353361,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": 0.8994189254918794,
+        "best_excess_12m_pct": 21.51983070865768,
+        "beta": 0.9415714943859476,
+        "jensen_alpha_pct": 8.144153070230072
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 5,
+      "code": "YED101G-GR",
+      "name": "Whiteoak Capital Mid Cap",
+      "score": 79.87,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 6792.1,
+        "expense_ratio": 0.95,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.024300000000000002,
+        "fund_manager": "Piyush Baranwal; Ramesh Mantri; Trupti Agrawal; Dheeresh Pathak; Ashish Agrawal",
+        "start_date": "2022-09-07"
+      },
+      "risk": {
+        "max_drawdown_pct": -19.329922267047138,
+        "recovery_days": 196,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.262963145970012,
+        "sortino": 1.6062878608157665,
+        "std_dev_pct": 15.690912425865594,
+        "sharpe": 1.1529961092870582,
+        "worst_12m_pct": 2.7510386057351344,
+        "best_12m_pct": 54.02448979591836,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 24.091560978186987
+      },
+      "components": {
+        "capacity": 89.16542857142858,
+        "cost": 27.777777777777786,
+        "churn": 100.0,
+        "downside": 93.4381310135961,
+        "consistency": 100.0,
+        "trailing_return": 77.4656
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 24.091560978186987,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 5.9215368024241535,
+        "beat_rate_pct": 98.01980198019803,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -1.3083058578214235,
+        "best_excess_12m_pct": 12.250650035564071,
+        "beta": 0.8963206819210257,
+        "jensen_alpha_pct": 7.183316609971875
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 6,
+      "code": "UNMFDG-GR",
+      "name": "Union Midcap",
+      "score": 79.39,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 1892.5,
+        "expense_ratio": 0.67,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.88,
+        "fund_manager": "Pratik Dharmshi; Gaurav Chopra",
+        "start_date": "2020-03-30"
+      },
+      "risk": {
+        "max_drawdown_pct": -21.26252126252126,
+        "recovery_days": 392,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.148981219009748,
+        "sortino": 1.1224056586359945,
+        "std_dev_pct": 16.618011025998715,
+        "sharpe": 0.8205606101443453,
+        "worst_12m_pct": -1.4111365369946505,
+        "best_12m_pct": 49.9407231772377,
+        "rolling_12m_positive_rate": 98.01980198019803,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 19.636085266878965
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 58.88888888888888,
+        "churn": 60.54054054054055,
+        "downside": 79.80480019295285,
+        "consistency": 100.0,
+        "trailing_return": 51.34439999999999
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 19.636085266878965,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 1.4660610911161314,
+        "beat_rate_pct": 80.19801980198021,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -5.472032964041553,
+        "best_excess_12m_pct": 5.988200299832492,
+        "beta": 0.9532241868286886,
+        "jensen_alpha_pct": 2.0353238682519574
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2020 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 7,
+      "code": "MHEBYDG-GR",
+      "name": "Mahindra Manulife Mid Cap",
+      "score": 77.07,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 5186.2,
+        "expense_ratio": 0.76,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.49,
+        "fund_manager": "Krishna Sanghavi; Neelesh Dhamnaskar; Kirti Dalvi",
+        "start_date": "2018-01-23"
+      },
+      "risk": {
+        "max_drawdown_pct": -20.92124530143762,
+        "recovery_days": 574,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.253044948856198,
+        "sortino": 1.289270027834527,
+        "std_dev_pct": 16.72095956786653,
+        "sharpe": 0.9447713534711443,
+        "worst_12m_pct": -6.3519637462235545,
+        "best_12m_pct": 64.12086829092716,
+        "rolling_12m_positive_rate": 86.13861386138613,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 21.79748360226954
+      },
+      "components": {
+        "capacity": 93.75371428571428,
+        "cost": 48.88888888888888,
+        "churn": 81.62162162162163,
+        "downside": 75.44861811096762,
+        "consistency": 87.34087694483733,
+        "trailing_return": 61.984399999999994
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 21.79748360226954,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 3.6274594265067073,
+        "beat_rate_pct": 62.37623762376238,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -4.35101240793192,
+        "best_excess_12m_pct": 11.16478699939325,
+        "beta": 0.9614049150086449,
+        "jensen_alpha_pct": 4.097162543917118
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2018 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 8,
+      "code": "TAGROGZ-GR",
+      "name": "Tata Mid Cap",
+      "score": 74.62,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 6056.4,
+        "expense_ratio": 0.84,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.40740000000000004,
+        "fund_manager": "Satish Mishra",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -21.218597945993235,
+        "recovery_days": 462,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.375161834422496,
+        "sortino": 1.0181019670327636,
+        "std_dev_pct": 15.390599694832224,
+        "sharpe": 0.7524771528448105,
+        "worst_12m_pct": -5.29425436373161,
+        "best_12m_pct": 50.66852925889827,
+        "rolling_12m_positive_rate": 87.12871287128714,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 17.581074638941562
+      },
+      "components": {
+        "capacity": 91.26742857142857,
+        "cost": 39.99999999999999,
+        "churn": 86.08648648648648,
+        "downside": 75.32130729368332,
+        "consistency": 88.75530410183876,
+        "trailing_return": 47.6844
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 17.581074638941562,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": -0.5889495368212714,
+        "beat_rate_pct": 52.475247524752476,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -6.007546294622502,
+        "best_excess_12m_pct": 2.6646037776963514,
+        "beta": 0.8804034630743318,
+        "jensen_alpha_pct": 0.8665432089016214
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "TRAILS Nifty Midcap 150 by 0.6 pp/yr over the 3.1y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 9,
+      "code": "EDMSD1-GR",
+      "name": "Edelweiss Mid Cap",
+      "score": 74.01,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 18704.0,
+        "expense_ratio": 0.71,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.4,
+        "fund_manager": "Dhruv Bhatia; Trideep Bhattacharya; Mehul Dalmia",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -20.0615977220465,
+        "recovery_days": 196,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.875375973845804,
+        "sortino": 1.46573036838009,
+        "std_dev_pct": 16.43285656864052,
+        "sharpe": 1.0592254078340728,
+        "worst_12m_pct": -1.6396069666427704,
+        "best_12m_pct": 64.95681605975724,
+        "rolling_12m_positive_rate": 99.00990099009901,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 23.40609920079708
+      },
+      "components": {
+        "capacity": 62.592,
+        "cost": 54.44444444444444,
+        "churn": 86.48648648648648,
+        "downside": 91.09550613966816,
+        "consistency": 100.0,
+        "trailing_return": 63.0312
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 23.40609920079708,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 5.236075025034246,
+        "beat_rate_pct": 93.06930693069307,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -0.7171749883528644,
+        "best_excess_12m_pct": 18.447430818682008,
+        "beta": 0.9459716679187037,
+        "jensen_alpha_pct": 5.893601132639766
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 10,
+      "code": "SU04PD-GR",
+      "name": "Sundaram Mid Cap",
+      "score": 73.82,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 14504.3,
+        "expense_ratio": 0.75,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.40299999999999997,
+        "fund_manager": "S. Bharath; Shalav Saket",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -20.689902969068886,
+        "recovery_days": 398,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.277984238254595,
+        "sortino": 1.364485015089191,
+        "std_dev_pct": 15.690416015081023,
+        "sharpe": 0.9807668884444817,
+        "worst_12m_pct": -2.314349125520454,
+        "best_12m_pct": 59.00577371821114,
+        "rolling_12m_positive_rate": 98.01980198019803,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 21.38864049351048
+      },
+      "components": {
+        "capacity": 70.9914,
+        "cost": 49.999999999999986,
+        "churn": 86.32432432432432,
+        "downside": 83.6041620161924,
+        "consistency": 100.0,
+        "trailing_return": 57.12199999999999
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 21.38864049351048,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 3.218616317747646,
+        "beat_rate_pct": 95.04950495049505,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -1.0976511230775579,
+        "best_excess_12m_pct": 10.864341844795788,
+        "beta": 0.9052759175088619,
+        "jensen_alpha_pct": 4.37141069169175
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    }
+  ],
+  "excluded": [
+    {
+      "rank": null,
+      "code": "TUDSG1G-GR",
+      "name": "Taurus Discovery",
+      "score": 36.4,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 135.0,
+        "expense_ratio": 1.7,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.83,
+        "fund_manager": "Anuj Kapil; Hemanshu Srivastava",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -23.926070319832494,
+        "recovery_days": null,
+        "still_underwater": true,
+        "downside_deviation_pct": 13.81466365746683,
+        "sortino": 0.43184602034464564,
+        "std_dev_pct": 18.20116614978897,
+        "sharpe": 0.3277706205075232,
+        "worst_12m_pct": -9.855970524200297,
+        "best_12m_pct": 43.26644600744722,
+        "rolling_12m_positive_rate": 60.0,
+        "rolling_windows": 100,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 11.965807522876858
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": 63.24324324324325,
+        "downside": 40.53076700574409,
+        "consistency": 50.0,
+        "trailing_return": 36.1184
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 11.965807522876858,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": -6.204216652885975,
+        "beat_rate_pct": 0.0,
+        "windows_compared": 100,
+        "worst_excess_12m_pct": -16.77862590742962,
+        "best_excess_12m_pct": -1.6751360155352621,
+        "beta": 1.01217260115611,
+        "jensen_alpha_pct": -6.352357503237755
+      },
+      "flags": [
+        "has not recovered its previous NAV peak",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "TRAILS Nifty Midcap 150 by 6.2 pp/yr over the 3.1y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": [
+        "AUM Rs 135 Cr below floor 500 Cr",
+        "expense ratio 1.70% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "KO123D-GR",
+      "name": "Kotak Midcap",
+      "score": 65.86,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 69282.8,
+        "expense_ratio": 0.39,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.267,
+        "fund_manager": "Atul Bhole",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -20.870190669678344,
+        "recovery_days": 212,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.470478788368961,
+        "sortino": 1.2184861053190514,
+        "std_dev_pct": 15.846847044309037,
+        "sharpe": 0.8819810644921829,
+        "worst_12m_pct": -0.7979957906516844,
+        "best_12m_pct": 52.159568689774474,
+        "rolling_12m_positive_rate": 98.01980198019803,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 19.976619024984487
+      },
+      "components": {
+        "capacity": 12.28688,
+        "cost": 90.0,
+        "churn": 93.67567567567568,
+        "downside": 86.9747684219842,
+        "consistency": 100.0,
+        "trailing_return": 54.5248
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 19.976619024984487,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 1.8065948492216535,
+        "beat_rate_pct": 84.15841584158416,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -4.020377497043247,
+        "best_excess_12m_pct": 13.839112865575999,
+        "beta": 0.9028767982868598,
+        "jensen_alpha_pct": 2.9885865620980567
+      },
+      "flags": [
+        "AUM Rs 69,283 Cr - verify it still holds genuine small caps and has not drifted to mid cap",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "AUM Rs 69,283 Cr above small cap capacity ceiling 60,000 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "MCOGT-GR",
+      "name": "HDFC Mid Cap",
+      "score": 56.05,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 105142.6,
+        "expense_ratio": 0.74,
+        "expense_ratio_date": "2026-06-30",
+        "portfolio_turnover": 0.044199999999999996,
+        "fund_manager": "Chirag Setalvad; Dhruv Muchhal",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.758357228921295,
+        "recovery_days": 193,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.820860273376656,
+        "sortino": 1.262702916564065,
+        "std_dev_pct": 14.869733644095028,
+        "sharpe": 0.9188820831603063,
+        "worst_12m_pct": 0.01404415482275656,
+        "best_12m_pct": 51.563238072744454,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 19.66353182692493
+      },
+      "components": {
+        "capacity": 0.0,
+        "cost": 51.11111111111111,
+        "churn": 100.0,
+        "downside": 87.71171527606775,
+        "consistency": 100.0,
+        "trailing_return": 65.7888
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 19.66353182692493,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 1.4935076511620977,
+        "beat_rate_pct": 90.0990099009901,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -1.6682366983361305,
+        "best_excess_12m_pct": 6.745735732669857,
+        "beta": 0.8500755670711115,
+        "jensen_alpha_pct": 3.318091624444204
+      },
+      "flags": [
+        "AUM Rs 105,143 Cr - verify it still holds genuine small caps and has not drifted to mid cap",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "AUM Rs 105,143 Cr above small cap capacity ceiling 60,000 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "LCIMG1-GR",
+      "name": "LIC Mid Cap",
+      "score": 47.03,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 375.9,
+        "expense_ratio": 1.41,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.58,
+        "fund_manager": "Manoj Bajpai",
+        "start_date": "2017-01-25"
+      },
+      "risk": {
+        "max_drawdown_pct": -21.46747587924058,
+        "recovery_days": 678,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.851167454525871,
+        "sortino": 1.0811625207379074,
+        "std_dev_pct": 16.473360057402243,
+        "sharpe": 0.7778035588474101,
+        "worst_12m_pct": -6.091197198385013,
+        "best_12m_pct": 59.20275403608739,
+        "rolling_12m_positive_rate": 80.19801980198021,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 18.81303807882224
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": 76.75675675675676,
+        "downside": 67.90172828680826,
+        "consistency": 78.85431400282887,
+        "trailing_return": 41.0712
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 18.81303807882224,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 0.6430139030594084,
+        "beat_rate_pct": 41.584158415841586,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -9.323767904565472,
+        "best_excess_12m_pct": 11.057983029881036,
+        "beta": 0.9369134790995287,
+        "jensen_alpha_pct": 1.410778387582912
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2017 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only",
+        "beat Nifty Midcap 150 on CAGR (+0.6 pp/yr) but won only 42% of rolling 12m windows - the edge is concentrated in a few periods, not repeated"
+      ],
+      "rejected_because": [
+        "AUM Rs 376 Cr below floor 500 Cr",
+        "expense ratio 1.41% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "HS17D-GR",
+      "name": "HSBC Midcap",
+      "score": 55.51,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 15578.1,
+        "expense_ratio": 1.22,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 1.29,
+        "fund_manager": "Cheenu Gupta; Mayank Chaturvedi",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -25.960469120797047,
+        "recovery_days": 489,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.376015234054023,
+        "sortino": 1.4940601510243319,
+        "std_dev_pct": 18.30676369897836,
+        "sharpe": 1.0916496039007588,
+        "worst_12m_pct": -4.651212527104908,
+        "best_12m_pct": 64.02855611928211,
+        "rolling_12m_positive_rate": 93.06930693069307,
+        "rolling_windows": 101,
+        "years_of_history": 3.058179329226557,
+        "cagr_pct": 25.98457134069452
+      },
+      "components": {
+        "capacity": 68.8438,
+        "cost": 0.0,
+        "churn": 38.37837837837837,
+        "downside": 81.28038766813383,
+        "consistency": 97.24186704384724,
+        "trailing_return": 62.296800000000005
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2023-07-31",
+        "end": "2026-08-21",
+        "years": 3.058179329226557,
+        "fund_cagr_pct": 25.98457134069452,
+        "bench_cagr_pct": 18.170024175762833,
+        "alpha_pct": 7.814547164931685,
+        "beat_rate_pct": 84.15841584158416,
+        "windows_compared": 101,
+        "worst_excess_12m_pct": -6.2503794337572804,
+        "best_excess_12m_pct": 17.87572277312845,
+        "beta": 1.023444100458769,
+        "jensen_alpha_pct": 7.529231895569453
+      },
+      "flags": [
+        "turnover 1.29 - the book turns over faster than once a year",
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "expense ratio 1.22% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "HSHMFG-GR",
+      "name": "HSBC Midcap",
+      "score": 73.02,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1082.1,
+        "expense_ratio": 0.83,
+        "expense_ratio_date": "2022-10-31",
+        "portfolio_turnover": 0.41,
+        "fund_manager": "Ankur Arora",
+        "start_date": "2021-09-24"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 41.1111111111111,
+        "churn": 85.94594594594595,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": null,
+      "flags": [
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "HOHMCDG-GR",
+      "name": "Helios Mid Cap",
+      "score": 84.38,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1951.3,
+        "expense_ratio": 0.78,
+        "expense_ratio_date": "2026-06-30",
+        "portfolio_turnover": 0.4,
+        "fund_manager": "Alok Bahl; Pratik Singh",
+        "start_date": "2025-03-13"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.742424242424235,
+        "recovery_days": 171,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.872409088960922,
+        "sortino": 2.0430982874198427,
+        "std_dev_pct": 16.116492739032584,
+        "sharpe": 1.3783023856043621,
+        "worst_12m_pct": 5.3537284894837445,
+        "best_12m_pct": 24.81132075471699,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 21,
+        "years_of_history": 1.429158110882957,
+        "cagr_pct": 28.213400389783992
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 46.66666666666666,
+        "churn": 86.48648648648648,
+        "downside": 100.0,
+        "consistency": 100.0,
+        "trailing_return": 41.4148
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": "2025-03-17",
+        "end": "2026-08-21",
+        "years": 1.429158110882957,
+        "fund_cagr_pct": 28.213400389783992,
+        "bench_cagr_pct": 20.341146383837415,
+        "alpha_pct": 7.872254005946576,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 21,
+        "worst_excess_12m_pct": 1.1533441801387276,
+        "best_excess_12m_pct": 11.671562795851107,
+        "beta": 0.9282847028407979,
+        "jensen_alpha_pct": 8.900733580467094
+      },
+      "flags": [
+        "1.4y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 1.4y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "BAMDDG-GR",
+      "name": "Bank Of India Mid Cap",
+      "score": 63.28,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 732.6,
+        "expense_ratio": 1.02,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.73,
+        "fund_manager": "Alok Singh",
+        "start_date": "2025-08-22"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 20.0,
+        "churn": 68.64864864864865,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "SAMIDG-GR",
+      "name": "Samco Mid Cap",
+      "score": 17.14,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 78.0,
+        "expense_ratio": 1.87,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 10.47,
+        "fund_manager": "Nirali Bhansali; Dhawal Dhanani; Umeshkumar Mehta; Vishal Shinde",
+        "start_date": "2026-02-10"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": 0.0,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Midcap 150",
+        "scheme_name": "Nippon India Nifty Midcap 150 Index Fund",
+        "scheme_code": "148726",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for downside",
+        "no data for consistency",
+        "turnover 10.47 - the book turns over faster than once a year"
+      ],
+      "rejected_because": [
+        "no usable NAV history",
+        "AUM Rs 78 Cr below floor 500 Cr",
+        "expense ratio 1.87% above 1.20%"
+      ]
+    }
+  ]
+}
