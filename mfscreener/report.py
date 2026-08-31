@@ -23,6 +23,13 @@ def _fmt(value, spec: str = ",.1f", dash: str = "n/a") -> str:
         return dash
 
 
+def _er_label(fundamentals) -> str:
+    """Expense ratio with source label: Total TER from Groww, or BER from Kuvera."""
+    value = _fmt(fundamentals.expense_ratio, ".2f")
+    suffix = " (Total TER)" if fundamentals.expense_ratio_is_total else " (BER)"
+    return f"{value}{suffix}"
+
+
 def _benchmark_of(ranked: List[Scored]):
     """The benchmark actually used, taken from the first fund that has one."""
     for s in ranked:
@@ -138,7 +145,7 @@ def render(
         c = s.components
         row = (
             f"| {i} | {s.display_name} | {_fmt(f.aum_cr, ',.0f')} | "
-            f"{_fmt(f.expense_ratio, '.2f')} | {_fmt(f.portfolio_turnover, '.2f')} | "
+            f"{_er_label(f)} | {_fmt(f.portfolio_turnover, '.2f')} | "
             f"**{s.total:.0f}** | {_fmt(c.get('capacity'), '.0f')} | "
             f"{_fmt(c.get('cost'), '.0f')} | {_fmt(c.get('churn'), '.0f')} | "
             f"{_fmt(c.get('downside'), '.0f')} | {_fmt(c.get('consistency'), '.0f')} |"
@@ -167,7 +174,7 @@ def render(
             f = s.fundamentals
             add(
                 f"| {s.display_name} | {_fmt(f.aum_cr, ',.0f')} | "
-                f"{_fmt(f.expense_ratio, '.2f')} | {'; '.join(s.rejected_because)} |"
+                f"{_er_label(f)} | {'; '.join(s.rejected_because)} |"
             )
         add("")
 
@@ -292,7 +299,8 @@ def _render_one(add, index: int, s: Scored) -> None:
     add("| Fact | Value |")
     add("| --- | --- |")
     add(f"| AUM | Rs {_fmt(f.aum_cr, ',.0f')} Cr |")
-    add(f"| Expense ratio (direct) | {_fmt(f.expense_ratio, '.2f')}% "
+    add(f"| Expense ratio (direct) | {_fmt(f.expense_ratio, '.2f')}%"
+        f"{' (Total TER)' if f.expense_ratio_is_total else ' (BER)'} "
         f"(as of {f.expense_ratio_date or 'n/a'}) |")
     add(f"| Portfolio turnover | {_fmt(f.portfolio_turnover, '.2f')} |")
     add(f"| Launched | {f.start_date or 'n/a'} "

@@ -41,6 +41,7 @@ def _fund(s: Scored, rank: Optional[int] = None) -> dict:
             "aum_cr": fundamentals.aum_cr,
             "expense_ratio": fundamentals.expense_ratio,
             "expense_ratio_date": fundamentals.expense_ratio_date,
+            "expense_ratio_is_total": fundamentals.expense_ratio_is_total,
             "portfolio_turnover": fundamentals.portfolio_turnover,
             "fund_manager": fundamentals.fund_manager,
             "start_date": fundamentals.start_date,

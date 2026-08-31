@@ -1,0 +1,1420 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-08-31",
+  "category": "Small Cap Fund",
+  "summary": {
+    "evaluated": 35,
+    "qualified": 22,
+    "shown": 10,
+    "benchmark": {
+      "label": "Nifty Smallcap 250",
+      "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+      "scheme_code": "147623",
+      "start": "2019-09-11",
+      "end": "2026-08-28",
+      "years": 6.962354551676934,
+      "fund_cagr_pct": 31.515198153930555,
+      "bench_cagr_pct": 22.300583709254607,
+      "alpha_pct": 9.214614444675949,
+      "beat_rate_pct": 72.10884353741497,
+      "windows_compared": 294,
+      "worst_excess_12m_pct": -17.424115903715595,
+      "best_excess_12m_pct": 34.12280617412471,
+      "beta": 0.8833334222755147,
+      "jensen_alpha_pct": 11.11634776094618
+    },
+    "short_benchmark_window": false
+  },
+  "methodology": {
+    "weights": {
+      "capacity": 0.3,
+      "cost": 0.2,
+      "churn": 0.15,
+      "downside": 0.2,
+      "consistency": 0.1,
+      "trailing_return": 0.05
+    },
+    "thresholds": {
+      "min_years_history": 3.0,
+      "min_aum_cr": 500.0,
+      "max_aum_cr": 60000.0,
+      "max_expense_ratio": 1.2
+    },
+    "ranking_note": "The structural score does not include alpha. For fund selection, read Jensen's Alpha first, Sharpe second, then rolling benchmark beat rate."
+  },
+  "funds": [
+    {
+      "rank": 1,
+      "code": "BASCDG-GR",
+      "name": "Bank Of India Small Cap",
+      "score": 84.5,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 2819.4,
+        "expense_ratio": 0.44,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.9,
+        "fund_manager": "Alok Singh; Nav Bhardwaj",
+        "start_date": "2018-12-19"
+      },
+      "risk": {
+        "max_drawdown_pct": -32.367149758454104,
+        "recovery_days": 169,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.099703095677876,
+        "sortino": 1.6731710438175187,
+        "std_dev_pct": 17.97628812027837,
+        "sharpe": 1.2192752895170844,
+        "worst_12m_pct": -17.725118483412327,
+        "best_12m_pct": 125.29043789097409,
+        "rolling_12m_positive_rate": 86.62613981762918,
+        "rolling_windows": 329,
+        "years_of_history": 7.668720054757015,
+        "cagr_pct": 27.918043902294933
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 84.44444444444444,
+        "churn": 59.45945945945946,
+        "downside": 87.53651762700235,
+        "consistency": 78.38094449234771,
+        "trailing_return": 66.9764
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2019-09-11",
+        "end": "2026-08-28",
+        "years": 6.962354551676934,
+        "fund_cagr_pct": 31.515198153930555,
+        "bench_cagr_pct": 22.300583709254607,
+        "alpha_pct": 9.214614444675949,
+        "beat_rate_pct": 72.10884353741497,
+        "windows_compared": 294,
+        "worst_excess_12m_pct": -17.424115903715595,
+        "best_excess_12m_pct": 34.12280617412471,
+        "beta": 0.8833334222755147,
+        "jensen_alpha_pct": 11.11634776094618
+      },
+      "flags": [],
+      "rejected_because": []
+    },
+    {
+      "rank": 2,
+      "code": "EDSCD1-GR",
+      "name": "Edelweiss Small Cap",
+      "score": 79.38,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 6825.0,
+        "expense_ratio": 0.65,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.21,
+        "fund_manager": "Dhruv Bhatia; Trideep Bhattacharya; Raj Koradia",
+        "start_date": "2019-02-07"
+      },
+      "risk": {
+        "max_drawdown_pct": -37.086250795671546,
+        "recovery_days": 186,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.81646486678451,
+        "sortino": 1.5117538892787128,
+        "std_dev_pct": 17.350917755169757,
+        "sharpe": 1.1166752607880077,
+        "worst_12m_pct": -27.379102294542466,
+        "best_12m_pct": 122.21802618328294,
+        "rolling_12m_positive_rate": 89.13043478260869,
+        "rolling_windows": 322,
+        "years_of_history": 7.534565366187543,
+        "cagr_pct": 25.375340609165463
+      },
+      "components": {
+        "capacity": 89.07142857142857,
+        "cost": 61.11111111111111,
+        "churn": 96.75675675675676,
+        "downside": 80.35184977781516,
+        "consistency": 69.89102896412004,
+        "trailing_return": 57.1904
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2019-09-11",
+        "end": "2026-08-28",
+        "years": 6.962354551676934,
+        "fund_cagr_pct": 26.881904067610552,
+        "bench_cagr_pct": 22.300583709254607,
+        "alpha_pct": 4.581320358355946,
+        "beat_rate_pct": 72.10884353741497,
+        "windows_compared": 294,
+        "worst_excess_12m_pct": -17.869294761837892,
+        "best_excess_12m_pct": 14.68829580872948,
+        "beta": 0.8505187993923566,
+        "jensen_alpha_pct": 7.017951181820717
+      },
+      "flags": [],
+      "rejected_because": []
+    },
+    {
+      "rank": 3,
+      "code": "RGSCD1-GR",
+      "name": "Invesco India Small Cap",
+      "score": 78.56,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 14474.7,
+        "expense_ratio": 0.41,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.33,
+        "fund_manager": "Aditya Khemani; Taher Badshah",
+        "start_date": "2018-10-30"
+      },
+      "risk": {
+        "max_drawdown_pct": -37.65923566878981,
+        "recovery_days": 278,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.362296256943829,
+        "sortino": 1.3608310004330937,
+        "std_dev_pct": 18.089510139967594,
+        "sharpe": 1.0052138970443578,
+        "worst_12m_pct": -24.124881740775784,
+        "best_12m_pct": 103.73921380632791,
+        "rolling_12m_positive_rate": 90.47619047619048,
+        "rolling_windows": 336,
+        "years_of_history": 7.819301848049282,
+        "cagr_pct": 24.183826983420253
+      },
+      "components": {
+        "capacity": 71.0506,
+        "cost": 87.77777777777777,
+        "churn": 90.27027027027027,
+        "downside": 76.19272920220833,
+        "consistency": 75.88131279001668,
+        "trailing_return": 66.3612
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2019-09-11",
+        "end": "2026-08-28",
+        "years": 6.962354551676934,
+        "fund_cagr_pct": 27.77672159378277,
+        "bench_cagr_pct": 22.300583709254607,
+        "alpha_pct": 5.476137884528164,
+        "beat_rate_pct": 73.80952380952381,
+        "windows_compared": 294,
+        "worst_excess_12m_pct": -33.63097721869238,
+        "best_excess_12m_pct": 15.588690179683404,
+        "beta": 0.8934612303017558,
+        "jensen_alpha_pct": 7.212782018275391
+      },
+      "flags": [],
+      "rejected_because": []
+    },
+    {
+      "rank": 4,
+      "code": "TASCFGZ-GR",
+      "name": "Tata Small Cap",
+      "score": 75.99,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 12695.7,
+        "expense_ratio": 0.5,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.0862,
+        "fund_manager": "Chandraprakash Padiyar; Jeetendra Khatri",
+        "start_date": "2018-11-13"
+      },
+      "risk": {
+        "max_drawdown_pct": -36.60510852620219,
+        "recovery_days": 221,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.364183353035639,
+        "sortino": 1.2268735906648056,
+        "std_dev_pct": 16.71223997591672,
+        "sharpe": 0.9076754551057579,
+        "worst_12m_pct": -28.087690993641456,
+        "best_12m_pct": 116.95933123543685,
+        "rolling_12m_positive_rate": 80.0,
+        "rolling_windows": 335,
+        "years_of_history": 7.789185489390828,
+        "cagr_pct": 21.16929002597685
+      },
+      "components": {
+        "capacity": 74.6086,
+        "cost": 77.77777777777777,
+        "churn": 100.0,
+        "downside": 76.06207553374468,
+        "consistency": 55.96181482937675,
+        "trailing_return": 44.959199999999996
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2019-09-11",
+        "end": "2026-08-28",
+        "years": 6.962354551676934,
+        "fund_cagr_pct": 23.856245154273026,
+        "bench_cagr_pct": 22.300583709254607,
+        "alpha_pct": 1.5556614450184192,
+        "beat_rate_pct": 57.48299319727891,
+        "windows_compared": 294,
+        "worst_excess_12m_pct": -26.54871198460222,
+        "best_excess_12m_pct": 23.762077628122093,
+        "beta": 0.8169891539561313,
+        "jensen_alpha_pct": 4.538845060658009
+      },
+      "flags": [],
+      "rejected_because": []
+    },
+    {
+      "rank": 5,
+      "code": "CASCDG-GR",
+      "name": "Canara Robeco Small Cap",
+      "score": 75.9,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 14230.8,
+        "expense_ratio": 0.44,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.3,
+        "fund_manager": "Pranav Gokhale; Shridatta Bhandwaldar",
+        "start_date": "2019-02-15"
+      },
+      "risk": {
+        "max_drawdown_pct": -36.18361836183618,
+        "recovery_days": 181,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.063588270118064,
+        "sortino": 1.27768058490166,
+        "std_dev_pct": 17.52865650346309,
+        "sharpe": 0.9522174787657741,
+        "worst_12m_pct": -31.56370656370656,
+        "best_12m_pct": 122.0028208744711,
+        "rolling_12m_positive_rate": 84.73520249221184,
+        "rolling_windows": 321,
+        "years_of_history": 7.520876112251882,
+        "cagr_pct": 22.691093101878913
+      },
+      "components": {
+        "capacity": 71.5384,
+        "cost": 84.44444444444444,
+        "churn": 91.89189189189189,
+        "downside": 77.31027797518368,
+        "consistency": 58.38137035566943,
+        "trailing_return": 49.398799999999994
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2019-09-11",
+        "end": "2026-08-28",
+        "years": 6.962354551676934,
+        "fund_cagr_pct": 26.45949244839216,
+        "bench_cagr_pct": 22.300583709254607,
+        "alpha_pct": 4.158908739137555,
+        "beat_rate_pct": 64.96598639455783,
+        "windows_compared": 294,
+        "worst_excess_12m_pct": -26.744775636538762,
+        "best_excess_12m_pct": 25.956011109710445,
+        "beta": 0.8601383056731549,
+        "jensen_alpha_pct": 6.4387359952304735
+      },
+      "flags": [],
+      "rejected_because": []
+    },
+    {
+      "rank": 6,
+      "code": "UTSPG1-GR",
+      "name": "UTI Small Cap",
+      "score": 75.78,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 5263.0,
+        "expense_ratio": 0.86,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.4,
+        "fund_manager": "Nitin Jain",
+        "start_date": "2020-12-22"
+      },
+      "risk": {
+        "max_drawdown_pct": -22.3367872138697,
+        "recovery_days": 558,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.304277155410091,
+        "sortino": 1.387087905608565,
+        "std_dev_pct": 15.577124667149933,
+        "sharpe": 1.0066059339554239,
+        "worst_12m_pct": -6.373288742063976,
+        "best_12m_pct": 63.206419668772405,
+        "rolling_12m_positive_rate": 89.56521739130436,
+        "rolling_windows": 230,
+        "years_of_history": 5.678302532511978,
+        "cagr_pct": 21.68002612391653
+      },
+      "components": {
+        "capacity": 93.53428571428572,
+        "cost": 37.777777777777764,
+        "churn": 86.48648648648648,
+        "downside": 77.7063670542604,
+        "consistency": 92.2360248447205,
+        "trailing_return": 48.536
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2020-12-23",
+        "end": "2026-08-28",
+        "years": 5.678302532511978,
+        "fund_cagr_pct": 21.68002612391653,
+        "bench_cagr_pct": 22.454484931858797,
+        "alpha_pct": -0.774458807942267,
+        "beat_rate_pct": 63.47826086956522,
+        "windows_compared": 230,
+        "worst_excess_12m_pct": -29.289661891058003,
+        "best_excess_12m_pct": 14.71672952633728,
+        "beta": 0.8136805080854127,
+        "jensen_alpha_pct": 2.2913324642778967
+      },
+      "flags": [
+        "TRAILS Nifty Smallcap 250 by 0.8 pp/yr over the 5.7y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 7,
+      "code": "IDD340-GR",
+      "name": "Bandhan Small Cap",
+      "score": 75.09,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 31103.0,
+        "expense_ratio": 0.33,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.23,
+        "fund_manager": "Manish Gunwani; Kirthi Jain; Ritika Behera; Gaurav Satra",
+        "start_date": "2020-02-26"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.336283185840713,
+        "recovery_days": 604,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.519210063091265,
+        "sortino": 1.9879266816140309,
+        "std_dev_pct": 17.180165572483354,
+        "sharpe": 1.4486048817253978,
+        "worst_12m_pct": -9.521319388576032,
+        "best_12m_pct": 112.24299065420564,
+        "rolling_12m_positive_rate": 82.78388278388277,
+        "rolling_windows": 273,
+        "years_of_history": 6.50239561943874,
+        "cagr_pct": 30.88727171715
+      },
+      "components": {
+        "capacity": 42.6764,
+        "cost": 96.66666666666666,
+        "churn": 95.67567567567568,
+        "downside": 85.91642508572404,
+        "consistency": 82.5484039769754,
+        "trailing_return": 63.3548
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2020-02-26",
+        "end": "2026-08-28",
+        "years": 6.50239561943874,
+        "fund_cagr_pct": 30.88727171715,
+        "bench_cagr_pct": 22.29005579914225,
+        "alpha_pct": 8.597215918007748,
+        "beat_rate_pct": 69.74169741697416,
+        "windows_compared": 271,
+        "worst_excess_12m_pct": -29.202146865165915,
+        "best_excess_12m_pct": 26.7117239722811,
+        "beta": 0.8121906527298951,
+        "jensen_alpha_pct": 11.656640664638239
+      },
+      "flags": [
+        "AUM Rs 31,103 Cr - verify it still holds genuine small caps and has not drifted to mid cap"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 8,
+      "code": "PRSCG1-GR",
+      "name": "PGIM India Small Cap",
+      "score": 73.9,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 1673.6,
+        "expense_ratio": 0.85,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.56,
+        "fund_manager": "Vinay Paharia; Puneet Pal; Utsav Mehta; Vivek Sharma",
+        "start_date": "2021-07-29"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.591503267973856,
+        "recovery_days": 546,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.667767487293512,
+        "sortino": 0.7469741998149911,
+        "std_dev_pct": 15.818289949304518,
+        "sharpe": 0.550977464086226,
+        "worst_12m_pct": -8.072916666666663,
+        "best_12m_pct": 42.285714285714285,
+        "rolling_12m_positive_rate": 87.06467661691542,
+        "rolling_windows": 201,
+        "years_of_history": 5.070499657768652,
+        "cagr_pct": 14.71552128244844
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 38.88888888888887,
+        "churn": 77.83783783783784,
+        "downside": 67.50839352632829,
+        "consistency": 88.6638237384506,
+        "trailing_return": 41.5884
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2021-08-02",
+        "end": "2026-08-28",
+        "years": 5.070499657768652,
+        "fund_cagr_pct": 14.71552128244844,
+        "bench_cagr_pct": 14.970994623023515,
+        "alpha_pct": -0.2554733405750742,
+        "beat_rate_pct": 55.72139303482587,
+        "windows_compared": 201,
+        "worst_excess_12m_pct": -38.427748550313474,
+        "best_excess_12m_pct": 10.084985445680918,
+        "beta": 0.7975259903388465,
+        "jensen_alpha_pct": 1.5609199113971446
+      },
+      "flags": [
+        "TRAILS Nifty Smallcap 250 by 0.3 pp/yr over the 5.1y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 9,
+      "code": "MHMSCDG-GR",
+      "name": "Mahindra Manulife Small Cap",
+      "score": 70.67,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 5086.5,
+        "expense_ratio": 0.9,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.95,
+        "fund_manager": "Krishna Sanghavi; Vishal Jajoo; Neelesh Dhamnaskar",
+        "start_date": "2022-12-14"
+      },
+      "risk": {
+        "max_drawdown_pct": -25.996360861654043,
+        "recovery_days": 626,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.364801797500705,
+        "sortino": 1.6958177101819734,
+        "std_dev_pct": 16.93967351862217,
+        "sharpe": 1.2378308146281862,
+        "worst_12m_pct": -8.59717850592151,
+        "best_12m_pct": 78.25604988370367,
+        "rolling_12m_positive_rate": 80.45112781954887,
+        "rolling_windows": 133,
+        "years_of_history": 3.704312114989733,
+        "cagr_pct": 26.968449871091593
+      },
+      "components": {
+        "capacity": 94.03857142857143,
+        "cost": 33.333333333333314,
+        "churn": 56.75675675675676,
+        "downside": 79.23628202414669,
+        "consistency": 79.21589688506982,
+        "trailing_return": 70.1136
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2022-12-14",
+        "end": "2026-08-28",
+        "years": 3.704312114989733,
+        "fund_cagr_pct": 26.968449871091593,
+        "bench_cagr_pct": 18.765569049836863,
+        "alpha_pct": 8.20288082125473,
+        "beat_rate_pct": 84.9624060150376,
+        "windows_compared": 133,
+        "worst_excess_12m_pct": -2.9681576187306185,
+        "best_excess_12m_pct": 14.905422359700474,
+        "beta": 0.9039538017668967,
+        "jensen_alpha_pct": 9.428965196773731
+      },
+      "flags": [
+        "3.7y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 10,
+      "code": "ITSCG1-GR",
+      "name": "ITI Small Cap",
+      "score": 67.81,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 3453.9,
+        "expense_ratio": 0.85,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 1.25,
+        "fund_manager": "Dhimant Shah; Alok Ranjan",
+        "start_date": "2020-02-17"
+      },
+      "risk": {
+        "max_drawdown_pct": -39.86034972590132,
+        "recovery_days": 189,
+        "still_underwater": false,
+        "downside_deviation_pct": 15.297611249612258,
+        "sortino": 1.1233990977480137,
+        "std_dev_pct": 19.98998696203257,
+        "sharpe": 0.8596965424817306,
+        "worst_12m_pct": -18.37394153716381,
+        "best_12m_pct": 112.1663788224025,
+        "rolling_12m_positive_rate": 80.88235294117648,
+        "rolling_windows": 272,
+        "years_of_history": 6.521560574948666,
+        "cagr_pct": 23.185322675514275
+      },
+      "components": {
+        "capacity": 98.70314285714285,
+        "cost": 38.88888888888887,
+        "churn": 40.54054054054054,
+        "downside": 71.23727093779897,
+        "consistency": 69.3645058516545,
+        "trailing_return": 63.184
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2020-02-19",
+        "end": "2026-08-28",
+        "years": 6.521560574948666,
+        "fund_cagr_pct": 23.185322675514275,
+        "bench_cagr_pct": 21.81672766649365,
+        "alpha_pct": 1.3685950090206234,
+        "beat_rate_pct": 65.07352941176471,
+        "windows_compared": 272,
+        "worst_excess_12m_pct": -30.838503143262177,
+        "best_excess_12m_pct": 13.385267839262482,
+        "beta": 0.9507028626798835,
+        "jensen_alpha_pct": 2.1483144047506464
+      },
+      "flags": [
+        "turnover 1.25 - the book turns over faster than once a year"
+      ],
+      "rejected_because": []
+    }
+  ],
+  "excluded": [
+    {
+      "rank": null,
+      "code": "SCAG-GR",
+      "name": "Nippon India Small Cap",
+      "score": 43.78,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 78956.7,
+        "expense_ratio": 0.7,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.21,
+        "fund_manager": "Samir Rachh; Kinjal Desai; Amber Singhania",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": -48.58371846504487,
+        "recovery_days": 1064,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.75675625908088,
+        "sortino": 1.4213331156923694,
+        "std_dev_pct": 17.24499484469846,
+        "sharpe": 1.051412324743122,
+        "worst_12m_pct": -32.429809685321274,
+        "best_12m_pct": 160.04406442995923,
+        "rolling_12m_positive_rate": 81.67202572347267,
+        "rolling_windows": 622,
+        "years_of_history": 13.650924024640657,
+        "cagr_pct": 24.131600119847562
+      },
+      "components": {
+        "capacity": 8.417320000000002,
+        "cost": 55.55555555555555,
+        "churn": 96.75675675675676,
+        "downside": 35.97329904833149,
+        "consistency": 52.92277464116651,
+        "trailing_return": 62.8848
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2019-09-11",
+        "end": "2026-08-28",
+        "years": 6.962354551676934,
+        "fund_cagr_pct": 27.5400572171931,
+        "bench_cagr_pct": 22.300583709254607,
+        "alpha_pct": 5.239473507938495,
+        "beat_rate_pct": 80.27210884353741,
+        "windows_compared": 294,
+        "worst_excess_12m_pct": -10.620834911829206,
+        "best_excess_12m_pct": 15.397447079768767,
+        "beta": 0.9005659740841048,
+        "jensen_alpha_pct": 6.860306170928737
+      },
+      "flags": [
+        "AUM Rs 78,957 Cr - verify it still holds genuine small caps and has not drifted to mid cap"
+      ],
+      "rejected_because": [
+        "AUM Rs 78,957 Cr above small cap capacity ceiling 60,000 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "HMEG-GR",
+      "name": "HSBC Small Cap Equity",
+      "score": 40.73,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 298.4,
+        "expense_ratio": 1.09,
+        "expense_ratio_date": "2022-10-31",
+        "portfolio_turnover": 0.33,
+        "fund_manager": "Ankur Arora",
+        "start_date": "2013-01-01"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 12.222222222222214,
+        "churn": 90.27027027027027,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 10.524840000000001
+      },
+      "benchmark": null,
+      "flags": [
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history",
+        "AUM Rs 298 Cr below floor 500 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "LCSCG1-GR",
+      "name": "LIC Small Cap",
+      "score": 61.49,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 758.0,
+        "expense_ratio": 1.44,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.77,
+        "fund_manager": "Dikshit Mittal",
+        "start_date": "2017-06-21"
+      },
+      "risk": {
+        "max_drawdown_pct": -27.01344937735326,
+        "recovery_days": 579,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.98653797546174,
+        "sortino": 1.0012515047857218,
+        "std_dev_pct": 19.004388358441254,
+        "sharpe": 0.7368846568773405,
+        "worst_12m_pct": -16.39919312147199,
+        "best_12m_pct": 63.339698046181184,
+        "rolling_12m_positive_rate": 64.70588235294117,
+        "rolling_windows": 102,
+        "years_of_history": 3.077344284736482,
+        "cagr_pct": 20.00404219467371
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 0.0,
+        "churn": 66.48648648648648,
+        "downside": 68.53466012654043,
+        "consistency": 48.72369767379027,
+        "trailing_return": 58.828
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2023-07-31",
+        "end": "2026-08-28",
+        "years": 3.077344284736482,
+        "fund_cagr_pct": 20.00404219467371,
+        "bench_cagr_pct": 17.445216219962024,
+        "alpha_pct": 2.5588259747116844,
+        "beat_rate_pct": 56.86274509803921,
+        "windows_compared": 102,
+        "worst_excess_12m_pct": -8.570718766575325,
+        "best_excess_12m_pct": 15.89093772777219,
+        "beta": 0.949381280955965,
+        "jensen_alpha_pct": 3.138168158948176
+      },
+      "flags": [
+        "3.1y history - not tested across a full cycle",
+        "NAV series covers only 3.1y but the fund dates to 2017 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": [
+        "expense ratio 1.44% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "BPSCDG-GR",
+      "name": "Baroda BNP Paribas Small Cap",
+      "score": 67.1,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1287.5,
+        "expense_ratio": 0.79,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.99,
+        "fund_manager": "Paresh Jain; Himanshu Singh",
+        "start_date": "2023-10-30"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.998301930365564,
+        "recovery_days": 674,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.81941650972157,
+        "sortino": 0.7026422446079965,
+        "std_dev_pct": 17.010822194174867,
+        "sharpe": 0.5295137112208521,
+        "worst_12m_pct": -9.518699142814457,
+        "best_12m_pct": 40.19206580549843,
+        "rolling_12m_positive_rate": 64.44444444444444,
+        "rolling_windows": 90,
+        "years_of_history": 2.8227241615331966,
+        "cagr_pct": 15.007463590955572
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 45.55555555555555,
+        "churn": 54.5945945945946,
+        "downside": 61.74991976307445,
+        "consistency": 56.34920634920635,
+        "trailing_return": 36.2332
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2023-11-01",
+        "end": "2026-08-28",
+        "years": 2.8227241615331966,
+        "fund_cagr_pct": 15.007463590955572,
+        "bench_cagr_pct": 16.80186631183378,
+        "alpha_pct": -1.7944027208782085,
+        "beat_rate_pct": 63.33333333333333,
+        "windows_compared": 90,
+        "worst_excess_12m_pct": -9.098417398616633,
+        "best_excess_12m_pct": 5.757730890308288,
+        "beta": 0.8485321879044678,
+        "jensen_alpha_pct": -0.15826766407631077
+      },
+      "flags": [
+        "2.8y history - not tested across a full cycle",
+        "TRAILS Nifty Smallcap 250 by 1.8 pp/yr over the 2.8y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": [
+        "only 2.8y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "QTSCGP-GR",
+      "name": "Quantum Small Cap",
+      "score": 65.2,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 254.1,
+        "expense_ratio": 0.7,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.1329,
+        "fund_manager": "Chirag Mehta; Abhilasha Satale",
+        "start_date": "2023-11-03"
+      },
+      "risk": {
+        "max_drawdown_pct": -18.20987654320988,
+        "recovery_days": 277,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.070171278530452,
+        "sortino": 0.7428505562264522,
+        "std_dev_pct": 14.362793527984799,
+        "sharpe": 0.5208340787588815,
+        "worst_12m_pct": -1.634241245136181,
+        "best_12m_pct": 25.098039215686274,
+        "rolling_12m_positive_rate": 96.62921348314607,
+        "rolling_windows": 89,
+        "years_of_history": 2.817248459958932,
+        "cagr_pct": 13.48063233555199
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 55.55555555555555,
+        "churn": 100.0,
+        "downside": 77.9886857410291,
+        "consistency": 100.0,
+        "trailing_return": 29.763599999999997
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2023-11-03",
+        "end": "2026-08-28",
+        "years": 2.817248459958932,
+        "fund_cagr_pct": 13.48063233555199,
+        "bench_cagr_pct": 15.97623969135662,
+        "alpha_pct": -2.49560735580463,
+        "beat_rate_pct": 88.76404494382022,
+        "windows_compared": 89,
+        "worst_excess_12m_pct": -16.54569192129985,
+        "best_excess_12m_pct": 13.240279664541465,
+        "beta": 0.690116774322224,
+        "jensen_alpha_pct": 0.595861979887621
+      },
+      "flags": [
+        "2.8y history - not tested across a full cycle",
+        "TRAILS Nifty Smallcap 250 by 2.5 pp/yr over the 2.8y overlap - the index fund was the better holding"
+      ],
+      "rejected_because": [
+        "only 2.8y history, need 3y",
+        "AUM Rs 254 Cr below floor 500 Cr"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "MOSCGD-GR",
+      "name": "Motilal Oswal Small Cap",
+      "score": 78.21,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 7604.5,
+        "expense_ratio": 0.85,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.24,
+        "fund_manager": "Varun Sharma; Swapnil Mayekar; Ajay Khandelwal; Ankit Agarwal; Rakesh Shetty; Bhalchandra Shinde",
+        "start_date": "2023-12-26"
+      },
+      "risk": {
+        "max_drawdown_pct": -23.69386719410793,
+        "recovery_days": 506,
+        "still_underwater": false,
+        "downside_deviation_pct": 12.36370736293134,
+        "sortino": 1.4332666037900819,
+        "std_dev_pct": 17.41734210963337,
+        "sharpe": 1.017404880192483,
+        "worst_12m_pct": -6.834515477476632,
+        "best_12m_pct": 47.749400170530045,
+        "rolling_12m_positive_rate": 90.2439024390244,
+        "rolling_windows": 82,
+        "years_of_history": 2.6639288158795345,
+        "cagr_pct": 23.72048886232303
+      },
+      "components": {
+        "capacity": 86.84428571428572,
+        "cost": 38.88888888888887,
+        "churn": 95.13513513513513,
+        "downside": 80.51522771022685,
+        "consistency": 93.20557491289199,
+        "trailing_return": 93.7692
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2023-12-29",
+        "end": "2026-08-28",
+        "years": 2.6639288158795345,
+        "fund_cagr_pct": 23.72048886232303,
+        "bench_cagr_pct": 11.148106685069138,
+        "alpha_pct": 12.572382177253893,
+        "beat_rate_pct": 97.5609756097561,
+        "windows_compared": 82,
+        "worst_excess_12m_pct": -2.796476186286312,
+        "best_excess_12m_pct": 25.705451115905475,
+        "beta": 0.8423405592393405,
+        "jensen_alpha_pct": 13.384029798198107
+      },
+      "flags": [
+        "2.7y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 2.7y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "JMSCDG-GR",
+      "name": "JM Small Cap",
+      "score": 66.29,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 868.3,
+        "expense_ratio": 0.95,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.64,
+        "fund_manager": "Satish Ramanathan; Asit Bhandarkar; Ruchi Fozdar; Deepak Gupta",
+        "start_date": "2024-06-18"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.360035258774225,
+        "recovery_days": 631,
+        "still_underwater": false,
+        "downside_deviation_pct": 15.05028862705529,
+        "sortino": 0.22113148825846604,
+        "std_dev_pct": 20.63507225285669,
+        "sharpe": 0.1612833084390807,
+        "worst_12m_pct": -9.590053157942169,
+        "best_12m_pct": 22.777092403217747,
+        "rolling_12m_positive_rate": 56.896551724137936,
+        "rolling_windows": 58,
+        "years_of_history": 2.1765913757700206,
+        "cagr_pct": 9.328092722820202
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 27.777777777777786,
+        "churn": 73.51351351351352,
+        "downside": 55.41101500038619,
+        "consistency": 50.0,
+        "trailing_return": 72.538
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2024-06-24",
+        "end": "2026-08-28",
+        "years": 2.1765913757700206,
+        "fund_cagr_pct": 9.328092722820202,
+        "bench_cagr_pct": 4.098248727218778,
+        "alpha_pct": 5.229843995601423,
+        "beat_rate_pct": 67.24137931034483,
+        "windows_compared": 58,
+        "worst_excess_12m_pct": -4.796918337794088,
+        "best_excess_12m_pct": 12.260518312342473,
+        "beta": 1.0512973580304965,
+        "jensen_alpha_pct": 5.327398811526234
+      },
+      "flags": [
+        "2.2y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 2.2y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "TSSCDG-GR",
+      "name": "Trustmf Small Cap",
+      "score": 78.26,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 2859.8,
+        "expense_ratio": 0.45,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 1.99,
+        "fund_manager": "Mihir Vora; Saurabh Kataria; Aakash Manghani",
+        "start_date": "2024-11-04"
+      },
+      "risk": {
+        "max_drawdown_pct": -24.02183803457689,
+        "recovery_days": 293,
+        "still_underwater": false,
+        "downside_deviation_pct": 13.399496818357933,
+        "sortino": 1.0545538487440116,
+        "std_dev_pct": 18.431543112187896,
+        "sharpe": 0.766647201215002,
+        "worst_12m_pct": -0.7279344858962755,
+        "best_12m_pct": 36.086529006882984,
+        "rolling_12m_positive_rate": 97.5,
+        "rolling_windows": 40,
+        "years_of_history": 1.809719370294319,
+        "cagr_pct": 20.130490941032498
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 83.33333333333333,
+        "churn": 0.5405405405405475,
+        "downside": 82.5562896359296,
+        "consistency": 100.0,
+        "trailing_return": 100.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2024-11-05",
+        "end": "2026-08-28",
+        "years": 1.809719370294319,
+        "fund_cagr_pct": 20.130490941032498,
+        "bench_cagr_pct": 2.8078944777254478,
+        "alpha_pct": 17.32259646330705,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 40,
+        "worst_excess_12m_pct": 5.42666052105728,
+        "best_excess_12m_pct": 25.629565519787832,
+        "beta": 0.9143296942135775,
+        "jensen_alpha_pct": 17.04912780711126
+      },
+      "flags": [
+        "turnover 1.99 - the book turns over faster than once a year",
+        "1.8y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 1.8y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "MASCD1-GR",
+      "name": "Mirae Small Cap",
+      "score": 90.55,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 5220.9,
+        "expense_ratio": 0.34,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.27,
+        "fund_manager": "Varun Goel",
+        "start_date": "2025-01-31"
+      },
+      "risk": {
+        "max_drawdown_pct": -15.106488360574543,
+        "recovery_days": 227,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.459372019444157,
+        "sortino": 1.1355373383164105,
+        "std_dev_pct": 15.548664257626585,
+        "sharpe": 0.7638603076528012,
+        "worst_12m_pct": 4.890100528199004,
+        "best_12m_pct": 23.764157933735586,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 28,
+        "years_of_history": 1.5633127994524298,
+        "cagr_pct": 17.877007463420757
+      },
+      "components": {
+        "capacity": 93.65457142857143,
+        "cost": 95.55555555555556,
+        "churn": 93.51351351351352,
+        "downside": 85.59228897194016,
+        "consistency": 100.0,
+        "trailing_return": 43.872
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2025-02-03",
+        "end": "2026-08-28",
+        "years": 1.5633127994524298,
+        "fund_cagr_pct": 17.877007463420757,
+        "bench_cagr_pct": 11.548831930170355,
+        "alpha_pct": 6.328175533250402,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 28,
+        "worst_excess_12m_pct": 3.8106103797349355,
+        "best_excess_12m_pct": 13.093479076083938,
+        "beta": 0.8157563138818928,
+        "jensen_alpha_pct": 7.350512781714841
+      },
+      "flags": [
+        "1.6y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 1.6y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "BJSCDG-GR",
+      "name": "Bajaj Finserv Small Cap",
+      "score": 74.21,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 2363.7,
+        "expense_ratio": 0.95,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.83,
+        "fund_manager": "Nimesh Chandan; Siddharth Chaudhary; Sorbh Gupta",
+        "start_date": "2025-07-18"
+      },
+      "risk": {
+        "max_drawdown_pct": -16.21891540996705,
+        "recovery_days": 175,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.087154194276257,
+        "sortino": 0.6768318105068052,
+        "std_dev_pct": 16.019403959360428,
+        "sharpe": 0.4684405653117521,
+        "worst_12m_pct": 8.309999999999995,
+        "best_12m_pct": 21.209866042951298,
+        "rolling_12m_positive_rate": 100.0,
+        "rolling_windows": 5,
+        "years_of_history": 1.1006160164271048,
+        "cagr_pct": 13.504138646680119
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 27.777777777777786,
+        "churn": 63.24324324324325,
+        "downside": 77.94719684178008,
+        "consistency": 100.0,
+        "trailing_return": 71.5448
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": "2025-07-22",
+        "end": "2026-08-28",
+        "years": 1.1006160164271048,
+        "fund_cagr_pct": 13.504138646680119,
+        "bench_cagr_pct": 3.7425063634139333,
+        "alpha_pct": 9.761632283266184,
+        "beat_rate_pct": 100.0,
+        "windows_compared": 5,
+        "worst_excess_12m_pct": 7.81405220573661,
+        "best_excess_12m_pct": 11.678393692208266,
+        "beta": 0.9108311469055962,
+        "jensen_alpha_pct": 9.56033416482389
+      },
+      "flags": [
+        "1.1y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "only 1.1y history, need 3y"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "HOHSCDG-GR",
+      "name": "Helios Small Cap",
+      "score": 73.98,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1455.1,
+        "expense_ratio": 0.88,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": 0.19,
+        "fund_manager": "Alok Bahl; Pratik Singh",
+        "start_date": "2025-11-27"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 35.55555555555554,
+        "churn": 97.83783783783784,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "SASCDG-GR",
+      "name": "Samco Small Cap",
+      "score": 21.82,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 170.3,
+        "expense_ratio": 1.63,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": null,
+        "fund_manager": "Nirali Bhansali; Dhawal Dhanani; Umeshkumar Mehta; Vishal Shinde",
+        "start_date": "2025-12-04"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 40.0,
+        "cost": 0.0,
+        "churn": null,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for churn",
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history",
+        "AUM Rs 170 Cr below floor 500 Cr",
+        "expense ratio 1.63% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "INSCG1-GR",
+      "name": "Groww Small Cap",
+      "score": 79.19,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 573.3,
+        "expense_ratio": 0.59,
+        "expense_ratio_date": "2026-07-31",
+        "portfolio_turnover": null,
+        "fund_manager": "Anupam Tiwari; Saptarshee Chatterjee; Nikhil Satam; Gagan Thareja",
+        "start_date": "2026-01-29"
+      },
+      "risk": {
+        "max_drawdown_pct": null,
+        "recovery_days": null,
+        "still_underwater": false,
+        "downside_deviation_pct": null,
+        "sortino": null,
+        "std_dev_pct": null,
+        "sharpe": null,
+        "worst_12m_pct": null,
+        "best_12m_pct": null,
+        "rolling_12m_positive_rate": null,
+        "rolling_windows": 0,
+        "years_of_history": null,
+        "cagr_pct": null
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 67.77777777777777,
+        "churn": null,
+        "downside": null,
+        "consistency": null,
+        "trailing_return": 0.0
+      },
+      "benchmark": {
+        "label": "Nifty Smallcap 250",
+        "scheme_name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+        "scheme_code": "147623",
+        "start": null,
+        "end": null,
+        "years": null,
+        "fund_cagr_pct": null,
+        "bench_cagr_pct": null,
+        "alpha_pct": null,
+        "beat_rate_pct": null,
+        "windows_compared": 0,
+        "worst_excess_12m_pct": null,
+        "best_excess_12m_pct": null,
+        "beta": null,
+        "jensen_alpha_pct": null
+      },
+      "flags": [
+        "no data for churn",
+        "no data for downside",
+        "no data for consistency"
+      ],
+      "rejected_because": [
+        "no usable NAV history"
+      ]
+    }
+  ]
+}

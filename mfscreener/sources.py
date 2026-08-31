@@ -12,8 +12,10 @@ stock-level concentration is out of scope and must not be inferred.
 """
 from __future__ import annotations
 
+import datetime as dt
 import json
 import logging
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
@@ -36,6 +38,7 @@ KUVERA_LIST = "https://api.kuvera.in/mf/api/v4/fund_schemes/list.json"
 KUVERA_DETAIL = "https://api.kuvera.in/mf/api/v5/fund_schemes/{code}.json"
 AMFI_NAVALL = "https://www.amfiindia.com/spages/NAVAll.txt"
 MFAPI_SCHEME = "https://api.mfapi.in/mf/{code}"
+GROWW_SCHEME = "https://groww.in/v1/api/data/mf/web/v5/scheme/search/{search_id}"
 
 _UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) mf-screener/1.0"
 _TIMEOUT = 30
@@ -144,6 +147,7 @@ class Fundamentals:
     isin: Optional[str] = None
     expense_ratio: Optional[float] = None
     expense_ratio_date: Optional[str] = None
+    expense_ratio_is_total: bool = False
     aum_raw: Optional[float] = None
     portfolio_turnover: Optional[float] = None
     fund_manager: Optional[str] = None
@@ -176,6 +180,79 @@ def _to_float(value) -> Optional[float]:
         return None
 
 
+def _slugify_scheme_name(name: str) -> str:
+    """Groww search_id slugs: lowercase, non-alphanumerics become hyphens."""
+    slug = re.sub(r"[^a-z0-9]+", "-", name.lower())
+    return slug.strip("-")
+
+
+def _groww_search_id_candidates(scheme_name: str) -> List[str]:
+    """Build likely Groww search_id values from a Kuvera scheme name."""
+    variants = {scheme_name}
+    variants.add(re.sub(r"flexicap", "flexi cap", scheme_name, flags=re.IGNORECASE))
+    variants.add(re.sub(r"flexi\s*cap", "flexi cap", scheme_name, flags=re.IGNORECASE))
+    return list(dict.fromkeys(_slugify_scheme_name(v) for v in variants if v))
+
+
+def fetch_total_ter(
+    isin: str,
+    cache_dir: Path,
+    *,
+    scheme_name: Optional[str] = None,
+) -> Optional[float]:
+    """Return Groww's Total TER for a direct-growth scheme, or None on failure.
+
+    Groww exposes Total TER (incl. brokerage + GST) via its scheme detail API.
+    There is no public ISIN endpoint, so the scheme name is used to derive the
+    Groww search_id slug and the response ISIN is verified before accepting it.
+    """
+    isin = (isin or "").strip()
+    if not isin:
+        return None
+
+    cache_path = cache_dir / "ter" / f"{isin}.json"
+    if cache_path.exists():
+        age_hours = (time.time() - cache_path.stat().st_mtime) / 3600.0
+        if age_hours < 24:
+            try:
+                cached = json.loads(cache_path.read_text())
+                return _to_float(cached.get("expense_ratio"))
+            except (json.JSONDecodeError, OSError) as exc:
+                LOG.warning("stale Groww TER cache unreadable for %s: %s", isin, exc)
+
+    if not scheme_name:
+        LOG.warning("Groww TER lookup skipped for %s: no scheme name to resolve search_id", isin)
+        return None
+
+    for search_id in _groww_search_id_candidates(scheme_name):
+        try:
+            raw = _cached(
+                cache_dir / "groww" / f"{search_id}.json",
+                lambda sid=search_id: _get(GROWW_SCHEME.format(search_id=sid)),
+                ttl_hours=24,
+            )
+            payload = json.loads(raw)
+        except (FetchError, json.JSONDecodeError) as exc:
+            LOG.warning("Groww scheme fetch failed for %s (%s): %s", isin, search_id, exc)
+            continue
+
+        if payload.get("isin") != isin:
+            continue
+
+        ter = _to_float(payload.get("expense_ratio"))
+        if ter is None:
+            LOG.warning("Groww returned no expense_ratio for %s (%s)", isin, search_id)
+            return None
+
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        cache_path.write_text(json.dumps({"expense_ratio": ter}))
+        return ter
+
+    LOG.warning("Groww TER not found for %s (tried %d search_id candidates)", isin,
+                len(_groww_search_id_candidates(scheme_name)))
+    return None
+
+
 def fetch_fundamentals(
     schemes: List[Scheme], *, cache_dir: Path, workers: int = 6
 ) -> Dict[str, Fundamentals]:
@@ -200,7 +277,7 @@ def fetch_fundamentals(
             return None
         d = payload[0]
         nav = d.get("nav") or {}
-        return Fundamentals(
+        fund = Fundamentals(
             code=scheme.code,
             name=scheme.name,
             short_name=d.get("short_name"),
@@ -223,6 +300,24 @@ def fetch_fundamentals(
                 if isinstance(v, (int, float))
             },
         )
+
+        total_ter = None
+        for label in dict.fromkeys(
+            n for n in (fund.name, fund.short_name, fund.fund_name) if n
+        ):
+            total_ter = fetch_total_ter(
+                fund.isin or "",
+                cache_dir,
+                scheme_name=label,
+            )
+            if total_ter is not None:
+                break
+        if total_ter is not None:
+            fund.expense_ratio = total_ter
+            fund.expense_ratio_date = dt.date.today().isoformat()
+            fund.expense_ratio_is_total = True
+
+        return fund
 
     out: Dict[str, Fundamentals] = {}
     with ThreadPoolExecutor(max_workers=workers) as pool:

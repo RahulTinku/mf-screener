@@ -3,6 +3,11 @@
   "reports": [
     {
       "category": "Small Cap Fund",
+      "generated_on": "2026-08-31",
+      "file": "small-cap-fund-2026-08-31.json"
+    },
+    {
+      "category": "Small Cap Fund",
       "generated_on": "2026-08-29",
       "file": "small-cap-fund-2026-08-29.json"
     },
@@ -15,6 +20,11 @@
       "category": "Focused Fund",
       "generated_on": "2026-08-29",
       "file": "focused-fund-2026-08-29.json"
+    },
+    {
+      "category": "Flexi Cap Fund",
+      "generated_on": "2026-08-31",
+      "file": "flexi-cap-fund-2026-08-31.json"
     },
     {
       "category": "Flexi Cap Fund",
