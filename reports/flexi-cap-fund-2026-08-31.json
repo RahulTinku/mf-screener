@@ -47,13 +47,13 @@
       "rank": 1,
       "code": "MAFCD1-GR",
       "name": "Mirae Flexi Cap",
-      "score": 87.1,
+      "score": 81.32,
       "qualified": true,
       "fundamentals": {
         "aum_cr": 4392.9,
-        "expense_ratio": 0.43,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 0.69,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.32,
         "fund_manager": "Varun Goel",
         "start_date": "2023-02-24"
@@ -75,7 +75,7 @@
       },
       "components": {
         "capacity": 96.02028571428572,
-        "cost": 85.55555555555556,
+        "cost": 56.666666666666664,
         "churn": 90.8108108108108,
         "downside": 78.86898559555978,
         "consistency": 100.0,
@@ -165,128 +165,6 @@
     },
     {
       "rank": 3,
-      "code": "SUFCDG-GR",
-      "name": "Sundaram Flexi Cap",
-      "score": 80.24,
-      "qualified": true,
-      "fundamentals": {
-        "aum_cr": 1998.7,
-        "expense_ratio": 0.62,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
-        "portfolio_turnover": 0.40299999999999997,
-        "fund_manager": "S. Bharath; Sandeep Agarwal; Shalav Saket",
-        "start_date": "2022-09-06"
-      },
-      "risk": {
-        "max_drawdown_pct": -15.662894866888832,
-        "recovery_days": 356,
-        "still_underwater": false,
-        "downside_deviation_pct": 9.314074603270182,
-        "sortino": 0.5183256367977028,
-        "std_dev_pct": 13.037351043594333,
-        "sharpe": 0.37029942921521186,
-        "worst_12m_pct": -4.002662894233167,
-        "best_12m_pct": 34.8842642668628,
-        "rolling_12m_positive_rate": 88.0,
-        "rolling_windows": 100,
-        "years_of_history": 3.033538672142368,
-        "cagr_pct": 10.827723649921328
-      },
-      "components": {
-        "capacity": 100.0,
-        "cost": 64.44444444444443,
-        "churn": 86.32432432432432,
-        "downside": 71.14856453486367,
-        "consistency": 90.0,
-        "trailing_return": 23.494
-      },
-      "benchmark": {
-        "label": "Nifty 500",
-        "scheme_name": "Motilal Oswal Nifty 500 Index Fund",
-        "scheme_code": "147625",
-        "start": "2023-08-16",
-        "end": "2026-08-28",
-        "years": 3.033538672142368,
-        "fund_cagr_pct": 10.827723649921328,
-        "bench_cagr_pct": 12.41128478617808,
-        "alpha_pct": -1.5835611362567512,
-        "beat_rate_pct": 62.0,
-        "windows_compared": 100,
-        "worst_excess_12m_pct": -6.77064439825903,
-        "best_excess_12m_pct": 5.734510756159361,
-        "beta": 0.8981550102036041,
-        "jensen_alpha_pct": -0.9306039026266575
-      },
-      "flags": [
-        "3.0y history - not tested across a full cycle",
-        "TRAILS Nifty 500 by 1.6 pp/yr over the 3.0y overlap - the index fund was the better holding"
-      ],
-      "rejected_because": []
-    },
-    {
-      "rank": 4,
-      "code": "BAMPDG-GR",
-      "name": "Bank Of India Flexi Cap",
-      "score": 80.01,
-      "qualified": true,
-      "fundamentals": {
-        "aum_cr": 2786.3,
-        "expense_ratio": 0.49,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
-        "portfolio_turnover": 0.92,
-        "fund_manager": "Alok Singh",
-        "start_date": "2020-06-29"
-      },
-      "risk": {
-        "max_drawdown_pct": -23.729233820976937,
-        "recovery_days": 512,
-        "still_underwater": false,
-        "downside_deviation_pct": 13.071789306677822,
-        "sortino": 1.2363312675871427,
-        "std_dev_pct": 17.606583837142285,
-        "sharpe": 0.9178987810834827,
-        "worst_12m_pct": -7.009465336403176,
-        "best_12m_pct": 67.19418306244656,
-        "rolling_12m_positive_rate": 77.0,
-        "rolling_windows": 100,
-        "years_of_history": 3.033538672142368,
-        "cagr_pct": 22.16106184315705
-      },
-      "components": {
-        "capacity": 100.0,
-        "cost": 78.88888888888889,
-        "churn": 58.37837837837838,
-        "downside": 76.99767798919747,
-        "consistency": 74.28571428571428,
-        "trailing_return": 52.9436
-      },
-      "benchmark": {
-        "label": "Nifty 500",
-        "scheme_name": "Motilal Oswal Nifty 500 Index Fund",
-        "scheme_code": "147625",
-        "start": "2023-08-16",
-        "end": "2026-08-28",
-        "years": 3.033538672142368,
-        "fund_cagr_pct": 22.16106184315705,
-        "bench_cagr_pct": 12.41128478617808,
-        "alpha_pct": 9.74977705697897,
-        "beat_rate_pct": 59.0,
-        "windows_compared": 100,
-        "worst_excess_12m_pct": -8.029860176733706,
-        "best_excess_12m_pct": 26.77596345049713,
-        "beta": 1.1498724430126133,
-        "jensen_alpha_pct": 8.788902143224863
-      },
-      "flags": [
-        "3.0y history - not tested across a full cycle",
-        "NAV series covers only 3.0y but the fund dates to 2020 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
-      ],
-      "rejected_because": []
-    },
-    {
-      "rank": 5,
       "code": "CADVDG-GR",
       "name": "Canara Robeco Flexi Cap",
       "score": 78.95,
@@ -345,6 +223,127 @@
         "NAV series covers only 3.0y but the fund dates to 2013 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
       ],
       "rejected_because": []
+    },
+    {
+      "rank": 4,
+      "code": "EDERD1-GR",
+      "name": "Edelweiss Flexi Cap",
+      "score": 78.3,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 3589.0,
+        "expense_ratio": 0.76,
+        "expense_ratio_date": "2026-07-31",
+        "expense_ratio_is_total": false,
+        "portfolio_turnover": 0.5,
+        "fund_manager": "Ashwani Agarwalla; Trideep Bhattacharya; Mehul Dalmia",
+        "start_date": "2015-02-03"
+      },
+      "risk": {
+        "max_drawdown_pct": -19.026548672566367,
+        "recovery_days": 462,
+        "still_underwater": false,
+        "downside_deviation_pct": 10.376142737921484,
+        "sortino": 1.023586674059795,
+        "std_dev_pct": 14.462231926224037,
+        "sharpe": 0.7343874367980604,
+        "worst_12m_pct": -5.037783375314852,
+        "best_12m_pct": 55.228419610333205,
+        "rolling_12m_positive_rate": 94.0,
+        "rolling_windows": 100,
+        "years_of_history": 3.033538672142368,
+        "cagr_pct": 16.620881434678747
+      },
+      "components": {
+        "capacity": 98.31714285714285,
+        "cost": 48.88888888888888,
+        "churn": 81.08108108108108,
+        "downside": 75.41271907746717,
+        "consistency": 98.57142857142857,
+        "trailing_return": 38.5068
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Motilal Oswal Nifty 500 Index Fund",
+        "scheme_code": "147625",
+        "start": "2023-08-16",
+        "end": "2026-08-28",
+        "years": 3.033538672142368,
+        "fund_cagr_pct": 16.620881434678747,
+        "bench_cagr_pct": 12.41128478617808,
+        "alpha_pct": 4.209596648500668,
+        "beat_rate_pct": 85.0,
+        "windows_compared": 100,
+        "worst_excess_12m_pct": -1.2132202541623949,
+        "best_excess_12m_pct": 14.299335549886784,
+        "beta": 1.005697789538377,
+        "jensen_alpha_pct": 4.173066497118427
+      },
+      "flags": [
+        "3.0y history - not tested across a full cycle",
+        "NAV series covers only 3.0y but the fund dates to 2015 - likely a merger, ISIN change or reclassification, so risk stats above cover the shorter period only"
+      ],
+      "rejected_because": []
+    },
+    {
+      "rank": 5,
+      "code": "YE1038-GR",
+      "name": "Whiteoak Capital Flexi Cap",
+      "score": 77.43,
+      "qualified": true,
+      "fundamentals": {
+        "aum_cr": 9136.2,
+        "expense_ratio": 0.83,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
+        "portfolio_turnover": 0.0152,
+        "fund_manager": "Piyush Baranwal; Ramesh Mantri; Trupti Agrawal; Dheeresh Pathak; Ashish Agrawal",
+        "start_date": "2022-08-02"
+      },
+      "risk": {
+        "max_drawdown_pct": -15.589123867069477,
+        "recovery_days": 192,
+        "still_underwater": false,
+        "downside_deviation_pct": 9.756366782737572,
+        "sortino": 1.1284299771838646,
+        "std_dev_pct": 13.593186585338488,
+        "sharpe": 0.8099187542909626,
+        "worst_12m_pct": -0.044113592500705234,
+        "best_12m_pct": 44.14363753213368,
+        "rolling_12m_positive_rate": 99.0,
+        "rolling_windows": 100,
+        "years_of_history": 3.033538672142368,
+        "cagr_pct": 17.009376746041973
+      },
+      "components": {
+        "capacity": 82.46799999999999,
+        "cost": 41.1111111111111,
+        "churn": 100.0,
+        "downside": 85.4738329530644,
+        "consistency": 100.0,
+        "trailing_return": 47.526799999999994
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Motilal Oswal Nifty 500 Index Fund",
+        "scheme_code": "147625",
+        "start": "2023-08-16",
+        "end": "2026-08-28",
+        "years": 3.033538672142368,
+        "fund_cagr_pct": 17.009376746041973,
+        "bench_cagr_pct": 12.41128478617808,
+        "alpha_pct": 4.598091959863893,
+        "beat_rate_pct": 96.0,
+        "windows_compared": 100,
+        "worst_excess_12m_pct": -1.6155600889804713,
+        "best_excess_12m_pct": 10.168396762576814,
+        "beta": 0.9358728739956748,
+        "jensen_alpha_pct": 5.009229227196748
+      },
+      "flags": [
+        "3.0y history - not tested across a full cycle"
+      ],
+      "rejected_because": []
     }
   ],
   "excluded": [
@@ -356,9 +355,9 @@
       "qualified": false,
       "fundamentals": {
         "aum_cr": 368.8,
-        "expense_ratio": 2.04,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 2.7,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.87,
         "fund_manager": "Anuj Kapil",
         "start_date": "2013-01-01"
@@ -411,20 +410,20 @@
       ],
       "rejected_because": [
         "AUM Rs 369 Cr below floor 500 Cr",
-        "expense ratio 2.04% above 1.20%"
+        "expense ratio 2.70% above 1.20%"
       ]
     },
     {
       "rank": null,
       "code": "FR1006-GR",
       "name": "Franklin Multi Factor",
-      "score": 60.94,
+      "score": 61.58,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 605.1,
-        "expense_ratio": 1.16,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.14,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.5481,
         "fund_manager": "Mukesh Jain; Arihant Jain",
         "start_date": "2025-11-28"
@@ -446,7 +445,7 @@
       },
       "components": {
         "capacity": 100.0,
-        "cost": 4.444444444444457,
+        "cost": 6.666666666666671,
         "churn": 78.48108108108107,
         "downside": null,
         "consistency": null,
@@ -543,54 +542,6 @@
     },
     {
       "rank": null,
-      "code": "D203-GR",
-      "name": "Bandhan Flexi Cap",
-      "score": 58.16,
-      "qualified": false,
-      "fundamentals": {
-        "aum_cr": 7575.1,
-        "expense_ratio": 0.92,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
-        "portfolio_turnover": 1.12,
-        "fund_manager": "Manish Gunwani; Viraj Kulkarni; Ritika Behera; Gaurav Satra",
-        "start_date": "2013-01-01"
-      },
-      "risk": {
-        "max_drawdown_pct": null,
-        "recovery_days": null,
-        "still_underwater": false,
-        "downside_deviation_pct": null,
-        "sortino": null,
-        "std_dev_pct": null,
-        "sharpe": null,
-        "worst_12m_pct": null,
-        "best_12m_pct": null,
-        "rolling_12m_positive_rate": null,
-        "rolling_windows": 0,
-        "years_of_history": null,
-        "cagr_pct": null
-      },
-      "components": {
-        "capacity": 86.92828571428572,
-        "cost": 31.111111111111086,
-        "churn": 47.56756756756757,
-        "downside": null,
-        "consistency": null,
-        "trailing_return": 25.5496
-      },
-      "benchmark": null,
-      "flags": [
-        "no data for downside",
-        "no data for consistency",
-        "turnover 1.12 - the book turns over faster than once a year"
-      ],
-      "rejected_because": [
-        "no usable NAV history"
-      ]
-    },
-    {
-      "rank": null,
       "code": "SBD099G-GR",
       "name": "SBI Flexicap",
       "score": 46.56,
@@ -598,8 +549,8 @@
       "fundamentals": {
         "aum_cr": 22896.6,
         "expense_ratio": 1.27,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.97,
         "fund_manager": "Anup Upadhyay",
         "start_date": "2013-01-01"
@@ -720,13 +671,13 @@
       "rank": null,
       "code": "MOFPGD-GR",
       "name": "Motilal Oswal Diversified Equity Flexicap Passive FoF",
-      "score": 47.27,
+      "score": 58.18,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 41.3,
-        "expense_ratio": 0.57,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 0.11,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": null,
         "fund_manager": "Swapnil Mayekar; Rakesh Shetty",
         "start_date": "2026-01-22"
@@ -748,7 +699,7 @@
       },
       "components": {
         "capacity": 40.0,
-        "cost": 70.0,
+        "cost": 100.0,
         "churn": null,
         "downside": null,
         "consistency": null,
@@ -848,13 +799,13 @@
       "rank": null,
       "code": "SH103D-GR",
       "name": "Shriram Flexi Cap",
-      "score": 37.12,
+      "score": 38.01,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 134.1,
-        "expense_ratio": 1.1,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.06,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.79,
         "fund_manager": "Prateek Nigudkar; Hitesh Savanth",
         "start_date": "2018-09-21"
@@ -876,7 +827,7 @@
       },
       "components": {
         "capacity": 40.0,
-        "cost": 11.1111111111111,
+        "cost": 15.555555555555543,
         "churn": 65.40540540540542,
         "downside": 38.39023175858295,
         "consistency": 45.58160608829876,
@@ -1043,13 +994,13 @@
       "rank": null,
       "code": "ESMFGD-GR",
       "name": "Navi Flexi Cap",
-      "score": 63.16,
+      "score": 58.72,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 289.9,
-        "expense_ratio": 0.51,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 0.71,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.44,
         "fund_manager": "Ashutosh Shirwaikar",
         "start_date": "2018-07-09"
@@ -1071,7 +1022,7 @@
       },
       "components": {
         "capacity": 40.0,
-        "cost": 76.66666666666666,
+        "cost": 54.44444444444444,
         "churn": 84.32432432432432,
         "downside": 65.71634857846978,
         "consistency": 84.28571428571428,
@@ -1111,9 +1062,9 @@
       "qualified": false,
       "fundamentals": {
         "aum_cr": 266.3,
-        "expense_ratio": 1.77,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.81,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 1.98,
         "fund_manager": "Nirali Bhansali; Dhawal Dhanani; Umeshkumar Mehta; Vishal Shinde",
         "start_date": "2022-02-04"
@@ -1166,20 +1117,83 @@
       ],
       "rejected_because": [
         "AUM Rs 266 Cr below floor 500 Cr",
-        "expense ratio 1.77% above 1.20%"
+        "expense ratio 1.81% above 1.20%"
+      ]
+    },
+    {
+      "rank": null,
+      "code": "BPFXDG-GR",
+      "name": "Baroda BNP Paribas Flexi Cap",
+      "score": 61.5,
+      "qualified": false,
+      "fundamentals": {
+        "aum_cr": 1263.4,
+        "expense_ratio": 1.35,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
+        "portfolio_turnover": 1.01,
+        "fund_manager": "Jitendra Sriram; Kirtan Mehta",
+        "start_date": "2022-08-22"
+      },
+      "risk": {
+        "max_drawdown_pct": -20.395797561188555,
+        "recovery_days": 675,
+        "still_underwater": false,
+        "downside_deviation_pct": 11.016554165324322,
+        "sortino": 0.7712565737240561,
+        "std_dev_pct": 14.834426567420039,
+        "sharpe": 0.5727615948737826,
+        "worst_12m_pct": -7.04850180715868,
+        "best_12m_pct": 46.55366839575996,
+        "rolling_12m_positive_rate": 88.0,
+        "rolling_windows": 100,
+        "years_of_history": 3.033538672142368,
+        "cagr_pct": 14.496589819793515
+      },
+      "components": {
+        "capacity": 100.0,
+        "cost": 0.0,
+        "churn": 53.513513513513516,
+        "downside": 62.85427622873427,
+        "consistency": 90.0,
+        "trailing_return": 37.9848
+      },
+      "benchmark": {
+        "label": "Nifty 500",
+        "scheme_name": "Motilal Oswal Nifty 500 Index Fund",
+        "scheme_code": "147625",
+        "start": "2023-08-16",
+        "end": "2026-08-28",
+        "years": 3.033538672142368,
+        "fund_cagr_pct": 14.496589819793515,
+        "bench_cagr_pct": 12.41128478617808,
+        "alpha_pct": 2.0853050336154357,
+        "beat_rate_pct": 72.0,
+        "windows_compared": 100,
+        "worst_excess_12m_pct": -5.590251815237046,
+        "best_excess_12m_pct": 7.842163669117584,
+        "beta": 1.0067196855064344,
+        "jensen_alpha_pct": 2.0422232161601315
+      },
+      "flags": [
+        "turnover 1.01 - the book turns over faster than once a year",
+        "3.0y history - not tested across a full cycle"
+      ],
+      "rejected_because": [
+        "expense ratio 1.35% above 1.20%"
       ]
     },
     {
       "rank": null,
       "code": "NJFCDG-GR",
       "name": "NJ Flexi Cap",
-      "score": 58.69,
+      "score": 57.36,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 2698.9,
-        "expense_ratio": 0.86,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 0.92,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.93,
         "fund_manager": "Viral Shah; Dhaval Patel; Jaimin Ilavia",
         "start_date": "2023-09-06"
@@ -1201,7 +1215,7 @@
       },
       "components": {
         "capacity": 100.0,
-        "cost": 37.777777777777764,
+        "cost": 31.111111111111086,
         "churn": 57.83783783783784,
         "downside": 40.15527305922877,
         "consistency": 44.278875849289676,
@@ -1237,13 +1251,13 @@
       "rank": null,
       "code": "HOHFCDG-GR",
       "name": "Helios Flexi Cap",
-      "score": 75.12,
+      "score": 75.56,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 8055.3,
-        "expense_ratio": 0.85,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 0.83,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.34,
         "fund_manager": "Alok Bahl; Pratik Singh",
         "start_date": "2023-11-13"
@@ -1265,7 +1279,7 @@
       },
       "components": {
         "capacity": 85.5562857142857,
-        "cost": 38.88888888888887,
+        "cost": 41.1111111111111,
         "churn": 89.72972972972973,
         "downside": 84.35133780325752,
         "consistency": 100.0,
@@ -1299,13 +1313,13 @@
       "rank": null,
       "code": "TSFCDG-GR",
       "name": "Trustmf Flexi Cap",
-      "score": 64.51,
+      "score": 52.06,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 1000.7,
-        "expense_ratio": 0.64,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.83,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 2.72,
         "fund_manager": "Mihir Vora; Saurabh Kataria; Aakash Manghani",
         "start_date": "2024-04-26"
@@ -1327,7 +1341,7 @@
       },
       "components": {
         "capacity": 100.0,
-        "cost": 62.222222222222214,
+        "cost": 0.0,
         "churn": 0.0,
         "downside": 61.60262593194065,
         "consistency": 79.004329004329,
@@ -1355,7 +1369,8 @@
         "2.3y history - not tested across a full cycle"
       ],
       "rejected_because": [
-        "only 2.3y history, need 3y"
+        "only 2.3y history, need 3y",
+        "expense ratio 1.83% above 1.20%"
       ]
     },
     {
@@ -1366,9 +1381,9 @@
       "qualified": false,
       "fundamentals": {
         "aum_cr": 226.9,
-        "expense_ratio": 1.41,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.46,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.42,
         "fund_manager": "Aejas Lakhani; Saravanan V N; Karthik Srinivas",
         "start_date": "2025-06-06"
@@ -1419,7 +1434,7 @@
       "rejected_because": [
         "only 1.2y history, need 3y",
         "AUM Rs 227 Cr below floor 500 Cr",
-        "expense ratio 1.41% above 1.20%"
+        "expense ratio 1.46% above 1.20%"
       ]
     },
     {
@@ -1430,9 +1445,9 @@
       "qualified": false,
       "fundamentals": {
         "aum_cr": 451.9,
-        "expense_ratio": 1.72,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.79,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 0.26,
         "fund_manager": "Prateek Jain; Anoop Vijaykumar; Divyansh Agnani",
         "start_date": "2025-08-04"
@@ -1483,20 +1498,20 @@
       "rejected_because": [
         "only 1.1y history, need 3y",
         "AUM Rs 452 Cr below floor 500 Cr",
-        "expense ratio 1.72% above 1.20%"
+        "expense ratio 1.79% above 1.20%"
       ]
     },
     {
       "rank": null,
       "code": "JI180-GR",
       "name": "Jioblackrock Flexi Cap",
-      "score": 51.22,
+      "score": 50.9,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 3270.6,
-        "expense_ratio": 1.1,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.11,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": 1.5238,
         "fund_manager": "Sahil Chaudhary; Tanvi Kacheria",
         "start_date": "2025-10-13"
@@ -1518,7 +1533,7 @@
       },
       "components": {
         "capacity": 99.22685714285714,
-        "cost": 11.1111111111111,
+        "cost": 9.999999999999986,
         "churn": 25.740540540540536,
         "downside": null,
         "consistency": null,
@@ -1554,13 +1569,13 @@
       "rank": null,
       "code": "WEFCDG-GR",
       "name": "The Wealth Company Flexi Cap",
-      "score": 58.18,
+      "score": 21.82,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 247.4,
-        "expense_ratio": 0.3,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.75,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": null,
         "fund_manager": "Aparna Shanker; Saloni Kapadia",
         "start_date": "2025-10-14"
@@ -1582,7 +1597,7 @@
       },
       "components": {
         "capacity": 40.0,
-        "cost": 100.0,
+        "cost": 0.0,
         "churn": null,
         "downside": null,
         "consistency": null,
@@ -1612,20 +1627,21 @@
       ],
       "rejected_because": [
         "no usable NAV history",
-        "AUM Rs 247 Cr below floor 500 Cr"
+        "AUM Rs 247 Cr below floor 500 Cr",
+        "expense ratio 1.75% above 1.20%"
       ]
     },
     {
       "rank": null,
       "code": "AKFCDG-GR",
       "name": "Abakkus Flexi Cap",
-      "score": 81.26,
+      "score": 64.29,
       "qualified": false,
       "fundamentals": {
         "aum_cr": 6338.0,
-        "expense_ratio": 0.41,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 0.83,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": null,
         "fund_manager": "Sanjay Doshi; Abhishek Srinivas",
         "start_date": "2025-12-29"
@@ -1647,7 +1663,7 @@
       },
       "components": {
         "capacity": 90.46285714285715,
-        "cost": 87.77777777777777,
+        "cost": 41.1111111111111,
         "churn": null,
         "downside": null,
         "consistency": null,
@@ -1687,9 +1703,9 @@
       "qualified": false,
       "fundamentals": {
         "aum_cr": 256.3,
-        "expense_ratio": 1.61,
-        "expense_ratio_date": "2026-07-31",
-        "expense_ratio_is_total": false,
+        "expense_ratio": 1.54,
+        "expense_ratio_date": "2026-08-31",
+        "expense_ratio_is_total": true,
         "portfolio_turnover": null,
         "fund_manager": "Kenneth Andrade",
         "start_date": "2026-03-02"
@@ -1742,7 +1758,7 @@
       "rejected_because": [
         "no usable NAV history",
         "AUM Rs 256 Cr below floor 500 Cr",
-        "expense ratio 1.61% above 1.20%"
+        "expense ratio 1.54% above 1.20%"
       ]
     }
   ]
