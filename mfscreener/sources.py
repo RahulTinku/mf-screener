@@ -38,7 +38,7 @@ KUVERA_LIST = "https://api.kuvera.in/mf/api/v4/fund_schemes/list.json"
 KUVERA_DETAIL = "https://api.kuvera.in/mf/api/v5/fund_schemes/{code}.json"
 AMFI_NAVALL = "https://www.amfiindia.com/spages/NAVAll.txt"
 MFAPI_SCHEME = "https://api.mfapi.in/mf/{code}"
-GROWW_SCHEME = "https://groww.in/v1/api/data/mf/web/v5/scheme/search/{search_id}"
+GROWW_SCHEME = "https://groww.in/v1/api/data/mf/web/v6/scheme/search/{search_id}"
 
 _UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) mf-screener/1.0"
 _TIMEOUT = 30
@@ -57,6 +57,11 @@ def _get(url: str, *, retries: int = 3, backoff: float = 1.5) -> bytes:
                 return resp.read()
         except (HTTPError, URLError, TimeoutError, OSError) as exc:
             last = exc
+            # DNS failures (nodename nor servname) are immediate and permanent —
+            # retrying wastes time. Bail out straight away.
+            msg = str(exc).lower()
+            if "nodename nor servname" in msg or "name or service not known" in msg:
+                break
             if attempt < retries - 1:
                 time.sleep(backoff * (attempt + 1))
     raise FetchError(f"GET {url} failed after {retries} attempts: {last}")
@@ -180,18 +185,75 @@ def _to_float(value) -> Optional[float]:
         return None
 
 
-def _slugify_scheme_name(name: str) -> str:
-    """Groww search_id slugs: lowercase, non-alphanumerics become hyphens."""
-    slug = re.sub(r"[^a-z0-9]+", "-", name.lower())
-    return slug.strip("-")
+def _slugify(text: str) -> str:
+    """Lowercase and replace non-alphanumeric runs with hyphens."""
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
 def _groww_search_id_candidates(scheme_name: str) -> List[str]:
-    """Build likely Groww search_id values from a Kuvera scheme name."""
-    variants = {scheme_name}
-    variants.add(re.sub(r"flexicap", "flexi cap", scheme_name, flags=re.IGNORECASE))
-    variants.add(re.sub(r"flexi\s*cap", "flexi cap", scheme_name, flags=re.IGNORECASE))
-    return list(dict.fromkeys(_slugify_scheme_name(v) for v in variants if v))
+    """Build Groww search_id candidates from a Kuvera scheme name.
+
+    Groww search_ids follow the pattern:
+      {fund-name-slugified}-direct-growth
+
+    Kuvera names look like:
+      "Invesco India Flexi Cap Growth Direct Plan"
+      "ICICI Prudential Flexi Cap Growth Direct Plan"
+
+    We strip trailing plan/option words and append "direct-growth".
+    Also generate a flexicap↔flexi-cap variant to handle both spellings.
+    """
+    # Strip trailing boilerplate Kuvera appends after the fund name
+    cleaned = re.sub(
+        r"\s*(growth\s+direct\s+plan|direct\s+plan\s+growth|direct\s+growth"
+        r"|direct\s+plan|growth\s+option|growth)\s*$",
+        "",
+        scheme_name,
+        flags=re.IGNORECASE,
+    ).strip()
+
+    # Normalise "flexicap" → "flexi cap" variant
+    alt = re.sub(r"flexicap", "flexi cap", cleaned, flags=re.IGNORECASE)
+
+    candidates = []
+    for base in dict.fromkeys([cleaned, alt]):  # preserve order, dedupe
+        slug_base = _slugify(base)
+        # Groww includes "fund" in slugs; Kuvera often omits it.
+        # Try both: with and without "-fund" suffix before "-direct-growth".
+        with_fund = slug_base + "-fund-direct-growth"
+        without_fund = slug_base + "-direct-growth"
+        for slug in (with_fund, without_fund):
+            if slug not in candidates:
+                candidates.append(slug)
+    return candidates
+
+
+_groww_reachable_cache: Optional[bool] = None
+
+
+def _groww_reachable(cache_dir: Path) -> bool:
+    """Probe groww.in once per process. Returns False immediately on DNS failure
+    so the threaded TER loop skips all 47 funds without waiting."""
+    global _groww_reachable_cache
+    if _groww_reachable_cache is not None:
+        return _groww_reachable_cache
+    probe_path = cache_dir / "groww" / "_probe.json"
+    # If a valid cached TER exists from a previous non-VPN run, treat as reachable.
+    if probe_path.exists():
+        age_hours = (time.time() - probe_path.stat().st_mtime) / 3600.0
+        if age_hours < 24:
+            _groww_reachable_cache = True
+            return True
+    try:
+        _get("https://groww.in/robots.txt", retries=1)
+        probe_path.parent.mkdir(parents=True, exist_ok=True)
+        probe_path.write_text("{}")
+        _groww_reachable_cache = True
+        LOG.info("Groww reachable — will fetch Total TER")
+    except FetchError:
+        _groww_reachable_cache = False
+        LOG.warning("Groww unreachable — skipping Total TER, using Kuvera BER for all funds")
+    return _groww_reachable_cache
 
 
 def fetch_total_ter(
@@ -222,6 +284,9 @@ def fetch_total_ter(
 
     if not scheme_name:
         LOG.warning("Groww TER lookup skipped for %s: no scheme name to resolve search_id", isin)
+        return None
+
+    if not _groww_reachable(cache_dir):
         return None
 
     for search_id in _groww_search_id_candidates(scheme_name):
